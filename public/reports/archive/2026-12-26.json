@@ -1,0 +1,1778 @@
+{
+  "schemaVersion": 1,
+  "reportDate": "2026-12-26",
+  "timeZone": "Asia/Jakarta",
+  "capturedAt": "2026-12-25T23:29:26.985Z",
+  "period": {
+    "start": "2026-12-24T23:29:26.985Z",
+    "end": "2026-12-25T23:29:26.985Z",
+    "durationHours": 24
+  },
+  "quality": "partial",
+  "coverage": {
+    "availableSources": 5,
+    "expectedSources": 5
+  },
+  "sourceStatus": {
+    "fires": {
+      "available": true,
+      "stale": false,
+      "lastSuccessfulAt": "2026-12-25T23:29:29.147Z",
+      "lastCheckedAt": "2026-12-25T23:29:27.809Z",
+      "lastOkAgeHours": 0,
+      "lastError": null,
+      "publisher": "NASA FIRMS",
+      "sourceUrl": "https://firms.modaps.eosdis.nasa.gov/",
+      "scope": "NASA FIRMS VIIRS 24 jam, Suomi-NPP, NOAA-20, NOAA-21 (arsip terbuka)",
+      "mode": "live",
+      "requestedDays": 1,
+      "bbox": {
+        "west": 94.5,
+        "south": -11.5,
+        "east": 141.5,
+        "north": 6.5
+      },
+      "payloadAssembledAt": "2026-12-25T23:29:34.443Z",
+      "dataAgeHours": 19,
+      "windowHours": 24,
+      "coverageStart": "2026-12-25T04:27:00.000Z",
+      "coverageEnd": "2026-12-25T18:51:00.000Z",
+      "reportedTotal": 254,
+      "returnedRecords": 254,
+      "truncated": false,
+      "referenceId": "ref-1",
+      "referenceUrl": "https://firms.modaps.eosdis.nasa.gov/"
+    },
+    "earthquakes": {
+      "available": true,
+      "partial": false,
+      "stale": false,
+      "subfeedCoverage": {
+        "expectedFeeds": 3,
+        "availableFeeds": 3,
+        "complete": true,
+        "failures": []
+      },
+      "lastSuccessfulAt": "2026-12-25T23:29:28.057Z",
+      "lastCheckedAt": "2026-12-25T23:29:27.853Z",
+      "lastOkAgeHours": 0.0021830555555555557,
+      "lastError": null,
+      "publisher": "BMKG",
+      "sourceUrl": "https://www.bmkg.go.id/gempabumi",
+      "scope": "BMKG, Badan Meteorologi, Klimatologi, dan Geofisika",
+      "payloadAssembledAt": "2026-12-25T23:29:35.916Z",
+      "retrievedAt": null,
+      "windowHours": 24,
+      "latestAnyAgeHours": 1.6,
+      "fetchedRecords": 25,
+      "filteredOut": 24,
+      "recordCount": 1,
+      "referenceId": "ref-2",
+      "referenceUrl": "https://www.bmkg.go.id/gempabumi",
+      "periodRecords": 1,
+      "includedRecords": 1,
+      "recordCoverageStart": "2026-12-25T21:52:21.000Z",
+      "recordCoverageEnd": "2026-12-25T21:52:21.000Z"
+    },
+    "tsunami": {
+      "available": true,
+      "partial": false,
+      "stale": false,
+      "subfeedCoverage": {
+        "expectedFeeds": 2,
+        "availableFeeds": 2,
+        "complete": true,
+        "failures": []
+      },
+      "lastSuccessfulAt": "2026-12-25T23:29:28.019Z",
+      "lastCheckedAt": "2026-12-25T23:29:27.912Z",
+      "lastOkAgeHours": 0.002193611111111111,
+      "lastError": null,
+      "publisher": "NOAA / Pacific Tsunami Warning Center",
+      "sourceUrl": "https://www.tsunami.gov/",
+      "scope": "Indonesia & kawasan sekitarnya",
+      "payloadAssembledAt": "2026-12-25T23:29:35.916Z",
+      "retrievedAt": null,
+      "recordCount": 0,
+      "referenceId": "ref-3",
+      "referenceUrl": "https://www.tsunami.gov/",
+      "periodRecords": 0,
+      "includedRecords": 0,
+      "recordCoverageStart": null,
+      "recordCoverageEnd": null
+    },
+    "eruptions": {
+      "available": true,
+      "stale": false,
+      "lastSuccessfulAt": "2026-12-25T23:29:29.446Z",
+      "lastCheckedAt": "2026-12-25T23:29:27.839Z",
+      "lastOkAgeHours": 0,
+      "lastError": null,
+      "publisher": "PVMBG / MAGMA Indonesia",
+      "sourceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "scope": "Pos Pengamatan Gunung Api (PVMBG) via MAGMA Indonesia",
+      "retrievedAt": "2026-12-25T23:29:29.446Z",
+      "windowHours": 24,
+      "recordCount": 13,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "periodRecords": 13,
+      "includedRecords": 13,
+      "recordCoverageStart": "2026-12-25T00:00:00.000Z",
+      "recordCoverageEnd": "2026-12-25T22:26:00.000Z"
+    },
+    "news": {
+      "available": true,
+      "stale": false,
+      "lastSuccessfulAt": "2026-12-25T23:29:29.772Z",
+      "lastCheckedAt": "2026-12-25T23:29:27.835Z",
+      "lastOkAgeHours": 0,
+      "lastError": null,
+      "publisher": "Google Berita, edisi Indonesia + edisi negara tetangga",
+      "sourceUrl": "https://news.google.com/",
+      "scope": "Google Berita, edisi Indonesia + edisi negara tetangga",
+      "retrievedAt": "2026-12-25T23:29:29.772Z",
+      "recordCount": 200,
+      "rejectedRecords": 0,
+      "partial": false,
+      "truncated": true,
+      "limitedToRecentFeed": true,
+      "referenceId": "ref-5",
+      "referenceUrl": "https://news.google.com/",
+      "periodRecords": 54,
+      "includedRecords": 40,
+      "recordCoverageStart": "2026-12-25T06:19:42.000Z",
+      "recordCoverageEnd": "2026-12-25T23:15:58.000Z"
+    }
+  },
+  "observations": {
+    "hotspots": {
+      "referenceId": "ref-1",
+      "referenceUrl": "https://firms.modaps.eosdis.nasa.gov/",
+      "retrievedAt": "2026-12-25T23:29:34.443Z",
+      "windowHours": 24,
+      "coverageStart": "2026-12-25T04:27:00.000Z",
+      "coverageEnd": "2026-12-25T18:51:00.000Z",
+      "reportedTotal": 254,
+      "highConfidence": 1,
+      "totalFrpMw": 1681,
+      "provinceRanking": [
+        {
+          "province": "Sulawesi Tengah",
+          "hotspots": 49,
+          "frpMw": 578
+        },
+        {
+          "province": "Kalimantan Timur",
+          "hotspots": 38,
+          "frpMw": 224
+        },
+        {
+          "province": "Sulawesi Tenggara",
+          "hotspots": 23,
+          "frpMw": 103
+        },
+        {
+          "province": "Maluku Utara",
+          "hotspots": 20,
+          "frpMw": 98
+        },
+        {
+          "province": "Kalimantan Tengah",
+          "hotspots": 11,
+          "frpMw": 68
+        },
+        {
+          "province": "Papua Selatan",
+          "hotspots": 10,
+          "frpMw": 25
+        },
+        {
+          "province": "Sulawesi Utara",
+          "hotspots": 5,
+          "frpMw": 27
+        },
+        {
+          "province": "Nusa Tenggara Barat",
+          "hotspots": 4,
+          "frpMw": 30
+        },
+        {
+          "province": "Sulawesi Selatan",
+          "hotspots": 4,
+          "frpMw": 20
+        },
+        {
+          "province": "Nusa Tenggara Timur",
+          "hotspots": 4,
+          "frpMw": 17
+        },
+        {
+          "province": "Kalimantan Utara",
+          "hotspots": 3,
+          "frpMw": 6
+        },
+        {
+          "province": "Jawa Barat",
+          "hotspots": 3,
+          "frpMw": 3
+        },
+        {
+          "province": "Jawa Timur",
+          "hotspots": 2,
+          "frpMw": 12
+        },
+        {
+          "province": "Maluku",
+          "hotspots": 2,
+          "frpMw": 11
+        },
+        {
+          "province": "Kalimantan Barat",
+          "hotspots": 2,
+          "frpMw": 5
+        }
+      ],
+      "provinceRankingMeta": {
+        "assignmentMethod": "coarse rectangular province boxes",
+        "assignedDetectionCount": 184,
+        "unassignedDetectionCount": 70,
+        "availableProvinceCount": 19,
+        "returnedProvinceCount": 15,
+        "maxReturned": 15,
+        "truncated": true
+      },
+      "returnedRecords": 254,
+      "truncated": false,
+      "interpretation": "Pusat permukiman yang masuk poligon indikatif dari seluruh klaster FIRMS dengan sampel NOAA GFS 10 m; bukan observasi asap, konsentrasi permukaan, laporan resmi, atau hitungan penduduk terpapar."
+    }
+  },
+  "events": [
+    {
+      "id": "eruption:semeru|2026-12-25t00%3A00%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T00:00:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Jumat, 25 Desember 2026, pukul 07:00 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 600,
+        "bearingLabel": "timur laut",
+        "durationS": null
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:semeru|2026-12-25t00%3A21%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T00:21:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Jumat, 25 Desember 2026, pukul 07:21 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 600,
+        "bearingLabel": "timur laut",
+        "durationS": null
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t00%3A53%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T00:53:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Jumat, 25 Desember 2026, pukul 09:53 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1925 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 53 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 600,
+        "bearingLabel": "barat laut",
+        "durationS": 53
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:semeru|2026-12-25t01%3A28%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T01:28:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Jumat, 25 Desember 2026, pukul 08:28 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": null
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t02%3A16%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T02:16:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Jumat, 25 Desember 2026, pukul 11:16 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 40 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": 40
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t06%3A19%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T06:19:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Jumat, 25 Desember 2026, pukul 15:19 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 50 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": 50
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmitafbvv95cuxqtnhvqkl1zxznnmfzd1liswnlswhdeg5dd1zlvdfsq2hstkxtnehprvdnufnxlupavkd6mwk4zjduewitqwfsyu15mvf6m1vwbnrvvezlshlozzjrnu1tr29nbgtjuzz3ymnlnkjaxzfqx1nyn1b6rg11bg1enmfhc0hkuzztrvlzejb2mjzmswl5egdsdxpkuzm",
+      "type": "news",
+      "observedAt": "2026-12-25T06:19:42.000Z",
+      "title": "Guna Hindari Karhutla Babinsa Sertu Riza Effendi Pimpin Sisir Lahan Gambut.",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-45",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnhvQkl1ZXZNNmFZd1lISWNLSWhDeG5Dd1ZLVDFsQ2hsTkxtNEhPRVdnUFNXLUpaVkd6MWk4ZjdUeWItQWFsYU15MVF6M1VWbnRvVEZlSHlOZzJRNU1TR29nbGtJUzZ3YmNlNkJaXzFQX1NyN1B6RG11bG1ENmFHc0hkUzZtRVlZejB2MjZmSWl5eGdsdXpKUzMwV3BTMllQcGJzcEZTMkNVLWRIMnFsRHd2anM?oc=5",
+      "facts": {
+        "domain": "SuaraLira.com",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmizafbvv95cuxqmkp6mnm3axbjt3zoskvkluvjm1ddme55oeh5q21vrkvpsha3te1wotnhdxzwtgzau2jqdhnvbjlvmnl4cxd4dknwywjkb0pus25ubdrzttz0yzrdwvl3cxlvbfllr0vmu3nyvtdsmvetekm5qnlqbufet2pbmna1zetbmlvwbfntwvj1rfzorfjnnetltkxrnu5",
+      "type": "news",
+      "observedAt": "2026-12-25T06:34:00.000Z",
+      "title": "Kaleidoskop 2026: Karhutla Hanguskan 3,69 Juta Hektare Area, 15 Petugas Gugur, Tetangga Protes",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-44",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkp6MnM3aXBJT3ZOSkVkLUVJM1dDME55OEh5Q21vRkVpSHA3TE1wOTNHdXZWTGZaU2JqdHNvbjlvMnl4cXd4dkNwYWJKb0puS25UbDRzTTZ0YzRDWVl3cXlvbFllR0VMU3NYVTdsMVEtekM5QnlQbUFET2pBMnA1ZEtBMlVWbFNTWVJ1RFZORFJnNEtlTkxRNU5hUjdEOGZURFBFa3BWUWNuQkVKc1djbmlEaFdfSWRSTlVjX3ZleWQ2NDJsVHdMRG5qNkw?oc=5",
+      "facts": {
+        "domain": "baca pesan",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiqwfbvv95cuxnuzktq1zidzr4dvv3oxuwcjbjbg5jclfjc1jmne1tcujutwhmoe1vy1lvafnwctffcwlpnnreb3pkvxg3sl9ddkffcevfemd0dmd3wgr6ew1czewzx05gsxjktmpydkfictg3mnnzlxqztlrzqu5sqkm1suzztjlhs3fnsg9tndzvwtdlrdfmufi4yzh1qk5jt3n",
+      "type": "news",
+      "observedAt": "2026-12-25T06:40:12.000Z",
+      "title": "Peringatan BMKG: Waspada Gelombang Tinggi 6 Meter",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-43",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzktQ1ZIdzR4dVV3OXUwcjBjbG5JclFjc1JMNE1tcUJuTWhMOE1VY1lvaFNWcTFFcWlpNnREb3pKVXg3Sl9DdkFFcEVFemd0dmd3WGR6eW1CZEwzX05GSXJKTmpydkFIcTg3MnNZLXQzTlRzQU5sQkM1SUZzTjlhS3FnSG9TNDZVWTdlRDFmUFI4Yzh1Qk5jT3N5cVFQLWpQRjFYd09yaU1CNTDSAbABQVVfeXFMT0h5M2FwNnpKeXpfVWM0SDNYRnkxS0tpb1hyZ1l6Tlo5b1ZzSmM0V0pWY1lvMWt1T0ZMNzZDV1lqRVpIYXlRRU55NlMtZ2dtQ3V1cTZYWlMzM1pKZ3FpX0VKcnlBTUZkVTdqUkNOM0pObUZYZy1KYS1oWUY1V0t2UFpJcEpicWlTZmlWbFU3OFZQS1h3SUMwbkhxYmViUFVkUVdIQ3pnTVlFZllSazZxRlA?oc=5",
+      "facts": {
+        "domain": "CNBC Indonesia",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiykfvx3lxte05dm1nahzmekjsvmp5uxm1cnpnckrkyugxr1njx1bowf92cs1artdxnlntuvjveneysf83sghuwg9tcumzr3juulhtwlr1sjhjuhhwml85ymrvx1vyzgjvdldn%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T07:01:38.000Z",
+      "title": "Karhutla di Papua Selatan ancam ketersediaan pangan dan memperburuk masalah air – 'Kami tidak punya harapan untuk mendapatkan makan lagi besok-besok'",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-42",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05dm1NaHZmekJsVmp5UXM1cnpNckRkYUgxR1NjX1BoWF92cS1aRTdXNlNTUVJVenEySF83SGhuWG9tcUMzR3JuUlhtWlR1SjhjUHhwMl85YmRVX1VYZGJvdldn?oc=5",
+      "facts": {
+        "domain": "BBC",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmisafbvv95cuxpb0nkagrfv3pvndrfnxo4tuneogvjzthnd2rsdepmcklkt3iyvkfmngx4chrisu0xnm5jbkm5y1zkq2ixrdz6cfa0reffm1k2uxporexymdljrnlhx3a2ntnzdxnjque5mxv2znnxbhndqmfjr1c1bkpfeg81a3ppbmdfddltcvdmeflfmul1nlvju2drempwull",
+      "type": "news",
+      "observedAt": "2026-12-25T08:06:22.000Z",
+      "title": "Penanggulangan Karhutla di Wilayah Koramil 02/Sungai Apit, Jumat 25 Desember",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-41",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0NKaGRFV3pvNDRfNXo4TUNEOGVjZThnd2RsdEpMcklKT3IyVkFmNGx4cHRISU0xNm5JbkM5Y1ZKQ2IxRDZ6cFA0REFFM1k2UXpoRExYMDlJRnlHX3A2NTNZdXNJQUE5MXV2ZnNXbHNDQmFjR1c1bkpfeG81a3ppbmdFdDltcVdmeFlfMUl1NlVJU2drempwUll3bFR5OTB5bnJ1MThSY01HZlFTM2dxaw?oc=5",
+      "facts": {
+        "domain": "Bermadah.co.id",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiwafbvv95cuxnousycdkwduh6ywe5zmlyd3z4bnzcwnfwmfn5tjzkovgyyuzyzen4ehpgsuxkogvnthpurg85akjmwk5byw5yexhxdlcyveuxaelzyk5orzdjtgx1s21owmrfzwl0wfe3zxbfc3zxbhhoujjrswjer3i5oflgy1hjvfqxdetmuefnbhdxnxnws2ntr0tsumhhb3j",
+      "type": "news",
+      "observedAt": "2026-12-25T08:13:00.000Z",
+      "title": "Libur Natal-Tahun Baru Bertepatan dengan Puncak Musim Hujan, BMKG Minta Kesiapsiagaan Diperkuat",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-40",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUsycDkwdUh6YWE5Zmlyd3Z4bnZCWnFWMFN5TjZkOVgyYUZyZEN4eHpGSUxkOGVNTHpURG85akJMWk5BYW5YeXhxdlcyVEUxaElzYk5oRzdjTGx1S21oWmRFZWl0WFE3ZXBfc3ZXbHhoUjJrSWJER3I5OFlGY1hjVFQxdEtmUEFnbHdXNXNwS2NtR0tsUmhhb3JkSTgtaVppX1RkbVlnNmY3ZFBlNkYxODNWMXRVSnhlUWVHaDFBT1I?oc=5",
+      "facts": {
+        "domain": "Kompas.com",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmivafbvv95cuxqznfsngjztk9hr1u2shb6avdhrevtrc1vvzjpq3z4eu84mflkx2zzzhhzovj2sc0ztgx6dng3tmitc0vptvqxzv85vzjlaffhexrkylnjs1gxewtqvu9jwdlgbvpgt2djbjrqdm1fbfhdrjlmdtfudejtz2dkuwu5bzjtn3j5qtqzum9hymzncnflmdrltunaq1v",
+      "type": "news",
+      "observedAt": "2026-12-25T08:30:18.000Z",
+      "title": "Karhutla 2026: 290 Satwa Liar Terdampak, Habitat Orangutan Terancam",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-39",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnFsNGJZTk9hR1U2SHB6aVdhREVTRC1VVzJPQ3Z4eU84MFlKX2ZZZHhzOVJ2SC0zTGx6dng3TmItc0VpTVQxZV85VzJLaFFheXRKYlNjS1gxeWtQVU9JWDlGbVpGT2dJbjRqdm1fbFhDRjlmdTFudEJtZ2dkUWU5bzJtN3J5QTQzUm9hYmZncnFlMDRLTUNaQ1V1aHpsaFM3V1B2VW91ak1kNkFwRzFLNUUyM0xnRUhkQ2Q2TdIBwgFBVV95cUxNcFU3S2ZMZi1wQXI5cUpaT2d5eTlnYzU0dGxrRzZvOWFfUkFDdW5FVW9GZ0tRN1VEV0lHMUxhU3lGUDBZUm9xMGNqTXdLSVZIaFc0Tmh0djFQZHU5RHF2M3N5VUtISFdxc29uOGl2T2JkWnk5VXQyODhjUDF2SVRWc1lZU2NkVENBSTlVb0hITEhTTTcxWXFLX0FPOWxMNUlzbUFyVloteEhCV24xdzB6TW1uODNCeXc3SWtXaE5PeHlwdw?oc=5",
+      "facts": {
+        "domain": "Jawa Pos",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmilafbvv95cuxosxu3txr1yjfmcmzzwdqts0t3chput253tnlpeg9ea1lyefnjsfnqcfa4vmlwve1puxdsdxm1cgytmw9eefzfywrcz2ljn090adh2dfzvmvdyem9muwx3tllbzew3wnnsaxnst2xnumx3avc5v0rqew9veml2suo5efzzq0zybvfbzfdvwvflsjdxsu11%3Foc%3",
+      "type": "news",
+      "observedAt": "2026-12-25T09:43:00.000Z",
+      "title": "Mengenang 22 Tahun Gempa dan Tsunami Aceh: Jangan Abaikan 170.000 MD",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-38",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXU3TXR1YjFmcmZZWDQtS0t3cHpUT253TnlpeG9Ea1lyeFNJSFNQcFA4VmlwVE1pUXdSdXM1cGYtMW9EeFZfYWRCZ2ljN090aDh2dFZvMVdyem9MUWx3TllBZEw3WnNsaXNsT2xnUmx3aVc5V0RQeW9veml2SUo5eFZZQ0ZybVFBZFdvWVFlSjdXSU11?oc=5",
+      "facts": {
+        "domain": "Tunas Hijau ID",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmitafbvv95cuxqzwk1aunvbuljngpbedvtnmpfwhayywpkthjjqy1jnxbdsw9kqy1nnzffcdztawywzernmlfuwdfzww9trud5wuk0y0l6wmjpymwwtfgxvfjgtdbfanlta0dlm05mtf9ycuhldk5sogvfymtwdenwu2tgczrcmky0wtf1dff5zgf1nenfctk4m3huyzvur3jdb01",
+      "type": "news",
+      "observedAt": "2026-12-25T10:00:10.000Z",
+      "title": "Kaleidoskop 2026: Erupsi Anak Krakatau dan Meluasnya Sebaran Abu Vulkanik",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-37",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWk1aUNvbUljNGpBeDVTNmpFWHAyYWpkTHJjQy1JNXBDSW9KQy1NNzFFcDZTaWYwZERNMlFUWDFzWW9TRUd5WUk0Y0l6WmJpYmwwTFgxVFJGTDBfanlta0dlM05MTF9YcUhldk5SOGVFYmtWdENWU2tGczRCMkY0WTF1dFF5ZGF1NENfcTk4M3hUYzVUR3JDb01XY3JRUHJ0TWFieHRXV0p1cmRCeHJEM1ZMSUs?oc=5",
+      "facts": {
+        "domain": "MetroTVNews.com",
+        "topic": "Penerbangan & bandara",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t10%3A18%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T10:18:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Jumat, 25 Desember 2026, pukul 19:18 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 68 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": 68
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmigafbvv95cuxpvk8wnlvxd1b3otbdbmdlvlrocfzfyznycgm4buxucvi1cddknwe1x20tc0djamnhqm8zynhrbk83ykp5rvu2wedxvu1bmxhwcnpodzhyt1m4rzlqemfewfktyvrsb0lvqthnmlbhtkk1bevyumtdrerpoupduxpjvg%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T10:42:00.000Z",
+      "title": "BMKG: Sebagian Besar Wilayah Indonesia Berpotensi Hujan Saat Natal",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-36",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVk8wNlVXd1B3OTBDbmdLVlRocFZFYzNycGM4bUxUcVI1cDdKNWE1X20tc0djamNhQm8zYnhRbk83Ykp5RVU2WEdxVU1BMXhwcnpodzhYT1M4RzlqemFEWFktYVRsb0lVQThNMlBhTkk1bEVYUmtDRERPOUpDUXpJVg?oc=5",
+      "facts": {
+        "domain": "Ujaran",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiywfbvv95cuxoqw1in21msw44tfznwvrrcw00wwhilwjxzepkn3dxcgxqymxqujlkemxruzjzvuh4tnfxx19xz1lqrmruvnpizhjrrflwvkx3elhpsen5t2tjeevxmxzaaezyzkzta0xuykhbcnr4t1flwgthnfp4ofzfvfg1shlscs1bavrut1cwsudtowjcbwhfwmhsrwllzlf",
+      "type": "news",
+      "observedAt": "2026-12-25T10:45:00.000Z",
+      "title": "Peringatan Dini Gelombang Tinggi 26-29 Desember, BMKG Petakan 29 Wilayah Perairan Terdampak",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-35",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQW1iN21mSW44TFZnWVRRcW00WWhILWJxZEpKN3dxcGxqYmxQUjlKemxrUzJzVUh4TnFXX19xZ1lQRmRUVnpIZHJrRFlWVkx3elhpSEN5T2tJeEVxMXZaaEZyZkZTa0xuYkhBcnR4T1FlWGthNFp4OFZfVFg1SHlScS1BaVRUT1cwSUdtOWJCbWhFWmhSRWllZlFqZWNBZGx4STJfcy00cWhfZGYxZ2ZsNzZNbERvWml1ZG5tSEZBR1R4SGVDVFRTRU5Tb9IB0AFBVV95cUxOeGRVM2JkcVpWM1p1YTdDaWh5aDJRaFlqN3JhcVYwZk1UYk5aODJla0duTG5jMHlBbWI1c0czT3lKdUVMbm1kelVCTU9IQ2s4ZnQ0d3ZLY0dxSk1GUi1GdlpHUThsTUVxem5CbmtxNk9zMHBPZ3AxS1QyY1QzblBBZGFHQk5rWE9kWnRiV0szWHlCM09Pd1EtSHVrZExGYlBGc3RNUkJoZUpMbDFyUlZyb0RLd1RkMnFrX0ptLUR3eE9sTDFLM0RCYVNBTFVqa2ZQ?oc=5",
+      "facts": {
+        "domain": "Kompas.tv",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmi3gfbvv95cuxqtmvnujfus0gwcmlaelzws3rtbl9kn3nmylzkejhyung3allmrtewowlsvhhqsxhyn0fbeknxz3q1dgnqb004q096sngwsdnrswntlvjyund2m2fqtuu5v2xclxhzedr2suhrzwlodhvbrgvoetdqtulhtedkbwtldlnxdhhlexluunptmtj2r2zlavn2q0gxx05",
+      "type": "news",
+      "observedAt": "2026-12-25T10:54:57.000Z",
+      "title": "Presiden Prabowo Minta Penyelamatan Warga Jadi Prioritas Utama dalam Penanganan Gempa di Sulut dan Malut",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-34",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmVnUjFUS0gwcmlaelZWS3Rtbl9kN3NMYlZKejhYUng3allMRTEwOWlsVHhqSXhYN0FBekNxZ3Q1dGNqb004Q096SngwSDNRSWNtLVJyUnd2M2FqTUU5V2xCLXhZeDR2SUhRZWlOdHVBRGVOeTdqTUlHTEdkbWtLdlNXdHhleXlUUnpTMTJ2R2ZLaVN2Q0gxX050engtTVE2N2tweFJuLWJ2dTlKM0Z2Tm5UMDdDbzlmVnEtR2xyS0IyNXlFSHZoOHRZZnlncjdoZ1hPbzBpZ2pScDhGOWc?oc=5",
+      "facts": {
+        "domain": "Tribratanews",
+        "topic": "Kebijakan pusat",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmitwfbvv95cuxqmjyyderhnegzwtg3wkrpyvlcvtbucgtqs0l1dlnbymnfr3jnuunwdy01ovjhwll3n0rndfhxbepudhbmmvetsdzeymxwazhztenxymmywgzbrln4vhnfng8zrljucfi0n3bmx3vjymvnnm00nwjsuwlvtdrhnfo2z0jxbwj4x1zydjmtu2e0ee5smhjlythyyly",
+      "type": "news",
+      "observedAt": "2026-12-25T11:00:00.000Z",
+      "title": "Dari Abu Karhutla hingga Pohon Sawit, Begini Cara Gereja di Indonesia Memaknai 'Kegelapan' Natal 2026",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-33",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMjYydERhNEgzWTg3WkRpYVlCVTBucGtQS0l1dlNBYmNfR3JNUUNWdy01OVJHWll3N0RndFhXbEpUdHBMMVEtSDZEYmxWazhzTENXYmMyWGZBRlN4VHNfNG8zRlJucFI0N3BMX3VJYmVnNm00NWJsUWlvTDRhNFo2Z0JXbWJ4X1ZYdjMtU2E0eE5SMHJlYThYYlYxYW8yVzdqUUFaM3FuS2liSG9SRndWalFsSW5tZnM?oc=5",
+      "facts": {
+        "domain": "AFU.id",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiwafbvv95cuxnzuswcko5yny5a3hpvkuzajlmrmywn21kwtvfazzjqtheoxnjwg9mvhhsevb3nzlkmxbjafk0szdwui1anm8tutvom1jnmy0trtdaavlztw1ptxp4wwfls3nyn3jrdfpaslvqmenoagjzywt3skdkmlrvvwjjskzknjy4sk5sm2thmtcxuknimum4oe9rs3vedhb",
+      "type": "news",
+      "observedAt": "2026-12-25T11:05:02.000Z",
+      "title": "CEGAH KARHUTLA, POLSEK SELAT GENCARKAN PEMASANGAN MAKLUMAT KAPOLDA KALTENG.",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-32",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZUswcko5YnY5a3hpVkUzajlmRmYwN21KWTVFazZjQThEOXNJWG9MVHhseVB3NzlkMXBjaFk0SzdWUi1aNm8tUTVOM1JNMy0tRTdaaVlZTW1PTXp4WWFLS3NYN3JrdFpaSlVQMENoaGJzYWt3SkdKMlRvVWJjSkZkNjY4Sk5sM2thMTcxUkNiMUM4OE9rS3VEdHBJR2Jrd3ZRZzJvYWxRYzNJMVhIdmZINXlDbXBQdTFZTnpwUFVGLVE?oc=5",
+      "facts": {
+        "domain": "ANALISNEWS",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmikwfbvv95cuxnafbkzlfnsepidmpimw9my3diwuxny29hwxbnu1lzvhdkely2blfxvwrjce1mn2fmrvfuweliofpad1hoeuvvuxverk9vvlllsnm4d01lvdbbynv1dc1jwmxfwxjiqjb2anhcaznfru9mmdfsswt6mhr3znn1m3hwcelsz3uxsza1alu2dkjlmjnuouu%3Foc%3D",
+      "type": "news",
+      "observedAt": "2026-12-25T11:09:00.000Z",
+      "title": "Cegah Karhutla, Personil Polsek Bunut Hilir Gencar Laksanakan Sosialisasi",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-31",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFBKZlFNSEpIdmpIMW9mY3dIWUxNY29HWXBnU1lzVHdkelY2blFXVWRjcE1mN2FMRVFUWEliOFpad1hoeUVvUXVERk9VVlllSnM4d01LVDBBYnV1dC1JWmxFWXJIQjB2anhCazNFRU9mMDFsSWt6MHR3ZnN1M3hWcElsZ3UxSzA1alU2dkJLMjNUOUU?oc=5",
+      "facts": {
+        "domain": "https://www.humaspolreskh.com/",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiykfvx3lxte9cuhlkr0kxrv9nqwpqn09kq3hzeukxrwpavmhpc1c3lwq3dmvrq2hsuf8xx1zqb1r0ywvmsm01rfc5ouo4dmvtwln5r29qvgg5zlpelvbcqs1wy3lpqunsq01b0gfnqvvfexfmtzvmztzts0npu2ftb3e1t0zmq2dvcwjxcvntwxdtmtlzs01laffmc19bcxvpvnd",
+      "type": "news",
+      "observedAt": "2026-12-25T11:21:12.000Z",
+      "title": "Pohon Natal karhutla hingga dekorasi sawit di sejumlah gereja",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-30",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CUHlKR0kxRV9NQWpqN09KQ3hzeUkxRWpaVmhPc1c3LWQ3dmVRQ2hsUF8xX1ZQb1R0YWVmSm01RFc5OUo4dmVTWlN5R29qVGg5ZlpELVBCQS1wY3lPQUNSQ01B0gFnQVVfeXFMTzVmZTZTS0NPU2FTb3E1T0ZmQ2dvcWJXcVNTWXdtMTlZS01LaFFMc19BcXVpVndYQ0NCYkwyUEp4YjRwZkk0Yml3ekt1UHh3NVNSbzhKSDdNV3hYVnFVY1BvVFFCVWpKZw?oc=5",
+      "facts": {
+        "domain": "BBC",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmivafbvv95cuxqbjj1dwitrvcwclctweiwegzru2tnbxm1suxpqzbtaectotrmzkc2exvtruxtxzzhyndxx0vwzed0de9km05oltzscu93aulzovl0x2vtblnpynu2v19qmkk2whfxd1jtenbfd3dutxjsmmizyjdubk9tem5sbmj2uhdkn3bps2x1ajcwae83d3pvtulzlwu0mep",
+      "type": "news",
+      "observedAt": "2026-12-25T11:33:00.000Z",
+      "title": "Kebakaran Hutan dan Nurani Manusia yang Kehilangan Amanah",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-29",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjJ1dWItRVcwclctWEIweGZRU2tNbXM1SUxpQzBTaEctOTRmZkc2eXVTRUxTXzZhYndXX0VWZEd0dE9kM05oLTZscU93aUlZOVl0X2VTblNpYnU2V19qMkk2WHFXd1JTenBfd3duTXJsMmIzYjdUbk9Tem5sbmJ2UHdKN3BpS2x1ajcwaE83d3pVTUlZLWU0MEplUWdLaDJZbkpKRFlreVRvQ3RLME9PVmlqaXB1ZGNNck1Xaw?oc=5",
+      "facts": {
+        "domain": "TIMES Indonesia",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:semeru|2026-12-25t11%3A42%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T11:42:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Jumat, 25 Desember 2026, pukul 18:42 WIB. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 12 mm dan durasi 103 detik.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": 103
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmi0wfbvv95cuxovk56aw9mq29dsvz2d1ficw1pu2hrnkjnwnlrmtnnaxruwhnonuhgcjr1snfkodniwtrhy2flbjmwx29aofrwnzrkv3vpstvpx21cv3pmamxjqnu3bxj1sldcdwdwaudsndbatunocdr6tnzhu3fptfjzq0vin29lt042btfjv0jxs2zma0ficm1hd2z5u2i1x0j",
+      "type": "news",
+      "observedAt": "2026-12-25T12:10:00.000Z",
+      "title": "BMKG Pantau Bibit Siklon Tropis 96P, Hujan Sedang-Lebat Berpotensi Guyur Maluku dan Papua Selatan",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-28",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVk56aW9MQ29DSVZ2d1FicW1PU2hrNkJnWnlrMTNnaXRUWHNoNUhGcjR1SnFkODNiWTRHY2FlbjMwX29aOFRwNzRkV3VPSTVPX21CV3pmamxJQnU3bXJ1SldCdWdwaUdSNDBaTUNOcDR6TnZHU3FPTFJzQ0VIN29lT042bTFJV0JxS2Zma0FIcm1hd2Z5U2I1X0JPVTZuOU5DdVA5M0wwTHM0bVowS09lYUFBVjBRSG9kcTdCVGlRX2ZxVlVfVlNSeXcwamFsYmJYUUVN0gHYAUFVX3lxTE9ERjNOM2dGT2pza3ItODBCTWlYN3hWRFRTVTlmajZ1d3dhMlRRRnoxQkl5TXlkODF2LW5fc19zQ2VndGEzT1MxQ1B5SkxfWTNLVVZiNzJaMlVnOXdYc1BMUVc2UlBwTFltS0cxSDBFdThidXNMTVc4Q2NSamF0dG9KLWkxWjJDVHhrOFl1TURtZGxsUFgtbUJaM3RDVUx4R1REN2ozMnBZT3FZa1plOVFZRnhDQkViTUJsUDIyVnRpZ20zUGVfQ1lhc2s2VlYtM1l1c21EYU02WA?oc=5",
+      "facts": {
+        "domain": "Kompas.tv",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmi3gfbvv95cuxnqwtrtzqzzfnmatlwa1dbvud1n1pmuc11zeuwlxuzrdvjsk16chyxehnsvxbzm1pkeujws051zgdmdjzlugzzb2x5azj6znrwr0ziwudqberaamrlbljnslbqdlnsyknemvfcbxppexmxchflrms1ylnxa2trnlexb3njrv9paktlcejxutzscjrkb1y4svdmrkk",
+      "type": "news",
+      "observedAt": "2026-12-25T12:19:00.000Z",
+      "title": "SOSIALISASI MAKLUMAT KAPOLDA KALTENG, AJAK WARGA CEGAH KARHUTLA DAN PAHAMI ANCAMAN SANKSI PIDANA",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-27",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQWtrTzQzZFNmaTlWa1dBVUd1N1pMUC11ZEUwLXUzRDVJSk16cHYxeHNsVXBzM1pkeUJWS051ZGdMdjZlUGZzb2x5azJ6ZnRWR0ZIWUdqbERaamRlblJNSlBQdlNsYkNEMVFCbXpPeXMxcHFlRms1YlNxa2trNlExb3NjRV9paktLcEJxUTZScjRKb1Y4SVdmRkkzeGRWRzVUQmJTSVhiTV9FSmMtSmVtTU5waVA4REh0bG5DS1lGSElRYU1SWFk2aHQ1ajJaRkx1ek43NEFkeVVQemZMcEE?oc=5",
+      "facts": {
+        "domain": "ANALISNEWS",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmisgjbvv95cuxpwejdrzrzagc1uletwklpae5sre12zehyuernegl4uhc4uthpbkdemtr6r21fmudfdw1ky0zllxruahnover1zk9sqwz6nfpkwmlxwnltdjnwvzn5yvb5rjd0zedrzznzcjnnmfjlv1p1u3frr2risxblsfm5z3veulptwkx0wv9ywtzry1pludlnzxhfqjfcvwp",
+      "type": "news",
+      "observedAt": "2026-12-25T12:24:06.000Z",
+      "title": "DALAM UPAYA PENCEGAHAN KEBAKARAN HUTAN DAN LAHAN, PERSONEL POLSEK PULAU PETAK SOSIALISASIKAN SANKSI PIDANA PELAKU KARHUTLA KE MASYARAKAT KECAMATAN PULAU PETAK",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-26",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPWEJDRzRZaGc1UlEtWklPaE5SRE12ZEhYUERNeGl4UHc4UThpbkdEMTR6R21FMUdFdW1kY0ZlLXRuaHNOVER1Zk9SQWZ6NFpkWmlXWnlTdjNwVzN5YVB5Rjd0ZEdRZzNZcjNnMFJlV1p1U3FrR2RISXBlSFM5Z3VEUlpTWkx0WV9YWTZRY1pLUDlNZXhFQjFCVWpwYnQzazdHV25Rc0tyVUQxM3Fway04TzBqaTFseXprZjEwVGx4MUpjVW84OVBtZnExeldISUhxaFZGZkRfUk5OVjQ0eV90dUY3el9FQmViWUxsVk5BY2tsY2xvVnVQQlZfUzRvUWQ1NkJFRUloeGs3b1VCLWpiNUJOVnpHOXZJbFN2dWtnMnhYNC1ROWNtQ3c2dFBTTE52UUE?oc=5",
+      "facts": {
+        "domain": "ANALISNEWS",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiuwfbvv95cuxoywz1quy1rwzhztlnm3bjr1r3s0nqnjd0evjmohvbehdlovewdnnda19ry3jsy0xhszdmem5er1jfczjlnel2tho2exczu1jxsxdutmu3og9rx3bks3h2shfmtjk0egzrwddtb1hrmi1qnnhzyvbftk5fmufnwtdgrzduuvppadjsthmwq3v3nks5otrkwtzimdb",
+      "type": "news",
+      "observedAt": "2026-12-25T12:30:00.000Z",
+      "title": "IsonAI, AI Asal Indonesia, Kini Terhubung ke Data BPS, BMKG, hingga Bank Indonesia",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-25",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWZ1QUY1RWZhZTlnM3BjR1R3S0NQNjd0eVJMOHVBeHdlOVEwdnNDa19rY3JsY0xhSzdmem5ER1JfczJLNEl2THo2eXczU1JXSXdUTmU3OG9RX3BkS3h2SHFMTjk0eGZRWDdTb1hrMi1qNnhZYVBFTk5fMUFnWTdGRzduUVpPaDJSTHMwQ3V3Nks5OTRkWTZIMDByYzJaLVRqZzVxNmtKVkpHSmxIM0kyam8tQ0lmSjI3bHhR?oc=5",
+      "facts": {
+        "domain": "REQnews.com",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmi5afbvv95cuxnm3lkmmlizvbgdnfqtthzymn2rzzlcxlmbvvtb2ziadvwd3hdvdlpvhdfedred3rjt1niugtkr282ywy3wuzqctjceglrrnz5qlvldm9nclm2wlfdogkwtknry2o3ctlrbnnkwfczngthbva0c0ngddf1c2lzn2thvvljsmpdem10y3jer0xsdnjfbun0n3n5r2v",
+      "type": "news",
+      "observedAt": "2026-12-25T12:30:03.000Z",
+      "title": "Cegah Karhutla Polsek Kapuas Hilir Himbau Warga Untuk Tidak Membuka Lahan Dan Kebun Dengan Cara Dibakar",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-24",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3lkMmlIZVBGdnFqTThZYmN2RzZLcXlMbVVTb2ZIaDVwd3hDVDlPVHdfeDREd3RJT1NIUGtkR282YWY3WUZqcTJCeGlrRnZ5QlVldm9nclM2WlFDOGkwTkNRY2o3cTlrbnNkWFczNGthbVA0c0NGdDF1c2lZN2tHVVljSmpDem10Y3JER0xsdnJFbUN0N3N5R2VTT1M1RUplYXlnT1J1SUxsR2pRdFhKd0JfaFY1Z2poT3NfOGFiZThTSk03ei1yODZ4RWg4ZWlsTzdKMGd2OUNpVkJRUHplOGRhN0U?oc=5",
+      "facts": {
+        "domain": "ANALISNEWS",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmimafbvv95cuxnstfwmfoyeg9qvg5onzrbagfmn19cx09oytfummxrs25xmki3chptn0xlunzxrthhnwnszki5wc1zwgjyymwxdwrwr0g1cvnmew9kvzlksjfgq1uwmmwtrklwrxoyatv2efdlczqzazlgvm41sffnys1ry29rehpozha1vwxzn1phqmfstukxsvdfcknmbuplrw%",
+      "type": "news",
+      "observedAt": "2026-12-25T12:49:53.000Z",
+      "title": "Cegah Kebakaran Hutan, Brimob Sambangi Warga Kelurahan Nalu",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-23",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTFwMFoyeG9qVG5oNzRBaGFMN19CX09oYTFUMmxrS25XMkI3cHptN0xLUnZxRThHNWNSZkI5WC1zWGJyYmwxdWRWR0g1cVNMeW9kVzlkSjFGQ1UwMmwtRklWRXoyaTV2eFdLczQzazlGVm41SFFnYS1rY29ReHpOZHA1VWxZN1pHQmFsTUkxSVdfckNMbUpLRw?oc=5",
+      "facts": {
+        "domain": "Website Resmi Polri",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmimwfbvv95cuxntwttrnngs3u3oxlomhrbaljaugdoagtwn2dowdzgy21emtn2ltlfzzn2sdjobjbddnliexvdbjnxbdnnn0g0wuhmr3vqouzmbxdoclvoa296y3ztslnhb3rkbwhut0nhajm4dna0ejbjb2nxadrswxlkuxdynjnis0u5bk5sr2oxemxjqxjnu016enbnsk9mrm8",
+      "type": "news",
+      "observedAt": "2026-12-25T12:59:53.000Z",
+      "title": "Tingkatkan Kewaspadaan, Brimob Sosialisasikan Bahaya Karhutla",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-22",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWttRnNGS3U3OXlOMHRBalJaUGdOaGtWN2doWDZGY21EMTN2LTlFZzN2SDJObjBDdnlIeXVDbjNxbDNnN0g0WUhmR3VqOUZmbXdOclVOa296Y3ZTSlNhb3RkbWhUT0NhajM4dnA0ejBjb2NxaDRsWXlKUXdYNjNiS0U5bk5sR2oxemxjQXJnU016enBNSk9mRm8xYw?oc=5",
+      "facts": {
+        "domain": "Website Resmi Polri",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmitafbvv95cuxqluo2m2h1avdsajliv3buvgnlc3m5eu9lr2xqew5sx19orfcxshveuvpjaldzwvpjvtzzqthfchc4s3z2tjjzx1qtnl95tm1iothtz0lxnlpxv2tglta2m3fjn1zbtwvoa2jimkvsyuxvam51aef3uknmbkoxuuhkc3hjzezqtk1qqk03rgo4bunmazzvejdax0d",
+      "type": "news",
+      "observedAt": "2026-12-25T13:10:22.000Z",
+      "title": "BMKG Ramal 2027 Lebih Basah, 47% Wilayah RI Diguyur Hujan",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-21",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUo2M2h1aVdsajlIV3BUVGNLc3M5eU9lR2xqeW5SX19oRFcxSHVEUVpJaldZWVpJVTZZQThFcHc4S3Z2TjJZX1QtNl95Tm1IOThTZ0lxNlpxV2tGLTA2M3FjN1ZBTWVOa2JIMkVsYUxvam51aEF3UkNMbkoxUUhkc3hjZEZQTk1QQk03RGo4bUNmazZVejdaX0dMOHlYcTB4TkN4bUxfZHlvYzU1V0hKa2M0bk7SAboBQVVfeXFMTThpemFiY2pwbDN4WG9nUWljLUk4M1pYbUdOSGJJT2pVWEZ1Wkw4Y19SaDZndkx6YjFxM3ZmQkNaRWtveTd1S0JXMDRnc3pGSFV2eE1Db1lzQlRZeHcxc0xEN3JJdGFKRmRPWGFQZzJwY1lUQUx5a1BxSTJkcTBVNHcwOWVfOWdMVUpNYWNDN2dfaTJwdnBWZmt4WUQ3dDVULWUwaTI2djZWTndRUWoyVXZvTm5NTVNXc0dn?oc=5",
+      "facts": {
+        "domain": "CNBC Indonesia",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmi0afbvv95cuxpmnzwt2hxenbfbi13wgwwq0jontlqbdnxdlbrq0l6a3p1odliyujdog04wuxyulnkahbrqvlvr1zosnppqws3dm5fny1imxhnc20xag8xs29btkj4v3i5nfuyodbnreq1cudkeww1yy13sgh6dtnhwmzzyncyqkh5wvdjnkhnlvdiu3h6zw1nd3fqlu8tczb1b2d",
+      "type": "news",
+      "observedAt": "2026-12-25T13:58:54.000Z",
+      "title": "Pohon Natal Karhutla dan Memori tentang Tobat Ekologis Paus Fransiskus",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-20",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMnZWT2hxenBFbi13WGwwQ0JoNTlQbDNXdlBrQ0l6a3p1ODliYUJDOG04WUxyUlNkaHBRQVlVR1ZOSnpPQWs3dm5fNy1iMXhNc20xaG8xS29BTkJ4V3I5NFUyODBnREQ1cUdKeWw1Yy13SGh6dTNHWmZZYncyQkh5WVdjNkhNLVdIU3h6ZW1nd3FQLU8tczB1b2dpa2VBbXJ4RFhBMkxKRlJwUlItYmZ3Z0tvZ01vRE9LQk5sVEgzcDVYaG9la3N1YlpwR1k2RGQ0?oc=5",
+      "facts": {
+        "domain": "Good News From Indonesia",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmizefvx3lxte5ibnzwylfmcey2qvjtevrrwgdub1hhyllqredxovo5dli0xzhceutveuzpm1p1q3fpcfawrk5yzkl6ofpkmfbimla4um1jwffir0dtejbmthnqb1pumddczjdpdmg%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T14:08:00.000Z",
+      "title": "Kesiapan Menghadapi Tahun 2027: Dari Proyeksi Iklim BMKG hingga Penutupan Jalur Pendakian",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-19",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ibnZwYlFmcEY2QVJteVRrWGdub1hhYllqREdxOVo5dlI0XzhCeUtVeUZpM1p1Q3FPcFAwRk5YZkl6OFpKMFBiMlA4Um1JWFFIR0dTejBMTHNqb1pUMDdCZjdpdmg?oc=5",
+      "facts": {
+        "domain": "Penasultra",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t14%3A19%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T14:19:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Jumat, 25 Desember 2026, pukul 23:19 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 77 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 300,
+        "bearingLabel": "barat laut",
+        "durationS": 77
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t15%3A05%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T15:05:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Sabtu, 26 Desember 2026, pukul 00:05 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1925 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 44 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 600,
+        "bearingLabel": "barat",
+        "durationS": 44
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmixafbvv95cuxncwjqbi16a3vostloaw5vtzf5sjnreeneuhdjv3hqtzjgqwfbewtwedbsswxstvuyynnzntnyq1puwg5drdzjwwe2rfjpsmdfdmluahlxahbxzuzgdjbnzy1ontfqvxn2nzvzdc1argnksnlbyue2a2tmadftov9vexl2edvmbjjfv1zqltddz2josljhrm5qm3n",
+      "type": "news",
+      "observedAt": "2026-12-25T15:17:00.000Z",
+      "title": "BMKG Prediksi Puncak Musim Hujan pada Januari 2027: Kebanyakan Ada di Jawa",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-18",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWJQbi16a3VoSTloaW5vTzF5SjNReENEUHdJV3hqTzJGQWFBeWtWeDBsSWxSTVUyYnNZNTNYQ1pUWG5DRDZJWWE2RFJpSmdfdmluaHlXaHBxZUZGdjBNZy1oNTFQVXN2NzVZdC1aRGNkSnlBYUE2a2tMaDFtOV9veXl2eDVMbjJfV1ZqLTdDZ2JOSlJHRm5QM3NMdXBnbzNRbFNFR1hkXzRqRkRlcWFQYUp0U0RyLUJwRmVmWGxyaDdSRjZP?oc=5",
+      "facts": {
+        "domain": "Kompas.com",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:semeru|2026-12-25t17%3A29%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T17:29:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Sabtu, 26 Desember 2026, pukul 00:29 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": null,
+        "bearingLabel": null,
+        "durationS": null
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmisgfbvv95cuxqculkce9sdzzzx2dwnnrtwlntsunnsjrnotlwskdmzwt5njvyofrfdedzewrwr18zznlov0tgne5xsjlzethdzzbwwdljatvrsg0xag9voxrvtwjzoglxtvzhwk0xzglxd09jee5oqvbangxuuu1xwlrua1n5z3a2utb3ohg0uu9kavzyzhjkr3zmytjkvlbwbur",
+      "type": "news",
+      "observedAt": "2026-12-25T19:08:28.000Z",
+      "title": "Polri Ungkap 72 Tersangka Karhutla, Penegakan Hukum Dilakukan di 9 Polda",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-17",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUlKcE9sdzZZX2dWNnRtWlNTSUNNSjRnOTlWSkdmZWt5NjVYOFRfdEdZeWRWR18zZnlOV0tGNE5xSjlzeThDZzBWWDlJaTVRSG0xaG9VOXRVTWJzOGlxTVZhWk0xZGlXd09JeE5oQVBaNGxUUU1XWlRua1N5Z3A2UTB3OHg0UU9KaVZyZHJKR3ZmYTJKVlBwbUR2eXNITFJGVEtXRk5KVVEwNWM2cm1mS0hn?oc=5",
+      "facts": {
+        "domain": "Tribratanews",
+        "topic": "Penegakan hukum",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiskfvx3lxte1hourkqvfgrflcdewzbwe1uf9hm1hlyudldez4z1ztdeprt05ia3awmdg4wxrmcgnmrmv6swlfs3p3zmnvdk5rqjjn%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T20:55:15.000Z",
+      "title": "KSrelief Distributes Food Baskets and Personal Care Kits to Earthquake-Affected People in Indonesia",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-16",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HOURkQVFGRFlCdEwzbWE1UF9HM1hlYUdldEZ4Z1ZtdEprT05ia3AwMDg4WXRMcGNmRmV6SWlfS3p3ZmNvdk5rQjJn?oc=5",
+      "facts": {
+        "domain": "وكالة الأنباء السعودية",
+        "topic": "Singapura",
+        "country": "Singapura"
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:semeru|2026-12-25t21%3A38%3A00.000z|semeru",
+      "type": "eruption",
+      "observedAt": "2026-12-25T21:38:00.000Z",
+      "title": "Semeru - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Semeru pada hari Sabtu, 26 Desember 2026, pukul 04:38 WIB dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 4376 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "location": "Semeru",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 700,
+        "bearingLabel": "utara",
+        "durationS": null
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "earthquake:2026-12-25t21%3A52%3A21%2B00%3A00|0.97|119.82|5.9",
+      "type": "earthquake",
+      "observedAt": "2026-12-25T21:52:21.000Z",
+      "title": "M5.9 - Pusat gempa berada di laut 104 km Barat Laut Toli-Toli",
+      "description": "IV Toli-Toli, IV Dampelas",
+      "location": "Pusat gempa berada di laut 104 km Barat Laut Toli-Toli",
+      "latitude": 0.97,
+      "longitude": 119.82,
+      "referenceId": "ref-2",
+      "referenceUrl": "https://www.bmkg.go.id/gempabumi",
+      "facts": {
+        "magnitude": 5.9,
+        "depthKm": 10,
+        "tsunami": false,
+        "felt": "IV Toli-Toli, IV Dampelas"
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official earthquake record"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmizgfbvv95cuxndezzuefyu2j6z1nrnlbndjq3r3blugrfcjnqowlxodbnsuz6luzcdkpfujiwwjfkrklic3jfdenvodr0wjhjsurfuzdptgqzu1bkotu1eunyn0p4tu1ndkjsugtva3zubk1bs1fmtze5mnaxeukwv0lvmgnvvuzltuczourinf9jexm4swluduktx2qxsgnkuvv",
+      "type": "news",
+      "observedAt": "2026-12-25T22:05:00.000Z",
+      "title": "Peringatan Dini BMKG Gelombang Tinggi Capai 4 Meter 26-29 Desember 2026, Waspada Perairan Ini",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-15",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEZzUEFyU2J6Z1NRNlBndjQ3R3BLUGRFcjNQOWlxODBNSUZ6LUZCdkpfUjIwWjFkRklIc3JfdENvODR0WjhjSURfUzdPTGQzU1BkOTU1eUNyN0p4TU1ndkJSUGtVa3ZUbk1BS1FmTzE5MnAxeUkwV0lvMGNvVUZlTUczOURINF9jeXM4SWludUktX2QxSGNKUVVzY20wTHVFTUFuTmgxLUNTNDFaeDRERmlvN0I1Q1Rvc3JIVFJ0VjkwSXJuUDdHM1luOUVtd9IB0wFBVV95cUxNNjA2ZlAxdFlGUk9QSjAybXFVOF93V1drdUsxZnktQm5tMmpCYWNoMjN5S1R2bTk3ay1xUkVGYzh1c1phNWgybmNFUk9yZFMzOVVCcFdRWVFobGFNRS1WQWFTUHFHSGg3bDNBM3QySDZxblRzZC1nWXR3eGJIUE5ZcFZ3NUVSZW1UYXdrUGx3cmFRenJOeW9PZTNnNVhldTNCTDFkdXpGOEx1bkhEZVRpUGpaTk5ZRF9fdUl1NklCMXhlU3VwTlFITXJKWFVEMk00cTlr?oc=5",
+      "facts": {
+        "domain": "Kompas.tv",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmizkfvx3lxtfbmmm9lrdfjqjdinkrvx0h1rnnqewpmem95y1n4rtfpamftc1brzvr6nklmngxidlb5rxjvlxotdzywtglyru1jellbczm2z3fsvmdmb3viage1zghos1fidkr5czlndw%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T22:06:00.000Z",
+      "title": "BMKG Prediksi Hujan Lebih Basah pada 2027 di Indonesia",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-14",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMm9lRDFJQjdiNkRvX0h1RnNQeWpMem95Y1N4RTFpamFtc1BRZVR6NklmNGxidlB5RXJVLXotdzYwTGlYRU1JellBczM2Z3FsVmdMb3ViaGE1ZGhoS1FIdkR5czlNdw?oc=5",
+      "facts": {
+        "domain": "Peradaban.id",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmitwfbvv95cuxnqnnea3g4t2nsenvbbmnoqxfqdnezbue2oghpm0dsm2vmoghqv3rjtxbdzjlqtwnnag5ddxi0rzrfdkpezetyret0ceotwtvhawrheknuee05ohp4s25ttte4b3v4bxh6v1bvzeplbkn1m3fhc3hsc3b2ntnycmronvliek1vn0lqtvpkbxhuovbqmhvhsthnmzc",
+      "type": "news",
+      "observedAt": "2026-12-25T22:15:55.000Z",
+      "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-13",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5",
+      "facts": {
+        "domain": "Reuters",
+        "topic": "Singapura",
+        "country": "Singapura"
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "eruption:ibu|2026-12-25t22%3A26%3A00.000z|ibu",
+      "type": "eruption",
+      "observedAt": "2026-12-25T22:26:00.000Z",
+      "title": "Ibu - PVMBG observation-post eruption report",
+      "description": "Terjadi erupsi G. Ibu pada hari Sabtu, 26 Desember 2026, pukul 07:26 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1825 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 64 detik.",
+      "location": "Ibu",
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-4",
+      "referenceUrl": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "facts": {
+        "heightM": 500,
+        "bearingLabel": "barat",
+        "durationS": 64
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "official eruption report"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiogfbvv95cuxns2ozyxdna0lwyjvbctvink4ymefvzhztv0tqmgswx1bunwoyn2xlwhfns1bfehc4bkfxsnvuetbfvdrszun6r3qxa1hkrujrdjvbeejislh4qlyxmvphczdlvdg2rwfkng1uvjgynhk4quljv0hetxnxajmyulzwy0syyk5nbghfswrpeetfrmfnwlpocw8zzuv",
+      "type": "news",
+      "observedAt": "2026-12-25T22:31:50.000Z",
+      "title": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-12",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS2ozYXdNa0lwYjVBcTVINk4yMEFVZHZtV0tQMGswX1BUNWoyN2xLWHFNS1BFeHc4bkFXSnVueTBfVDRsZUN6R3Qxa1hkRUJrdjVBeEJISlh4QlYxMVphczdLVDg2RWFkNG1uVjgyNHk4QUlJV0hETXNxajMyUlZwY0syYk5NbGhfSWRpeEtFRmFNWlpOcW8zZUVVQnNHYnBVNXc?oc=5",
+      "facts": {
+        "domain": "Anadolu Ajansı",
+        "topic": "Singapura",
+        "country": "Singapura"
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmijafbvv95cuxoqxn1n2jgwthkowtrtnlbogtptgnhuzlbotk4ddj2bwv1rgfqmhdowmnvz0pjbhjsvy1anlpwyjhoyjdzvktnzlvjz1dmbndmsxvcew5seenruezqrgq1dtfnmdhjeljmmwvuagtxng5tre5nm3vjnvjlsgj6cjkwwg85tzhmvk1rb1kxtg%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T22:41:58.000Z",
+      "title": "Gempa Hari Ini di Indonesia: Toli-Toli Diguncang Magnitudo 5,9",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-11",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXN1N2JGWThkOWtrTnlBOGtpTGNhUzlBOTk4dDJ2bWV1RGFQMHdOWmNVZ0pjbHJSVy1aNlpwYjhOYjdZVktNZlVJZ1dMbndMSXVCeW5seENrUEZQRGQ1dTFnMDhJelJMMWVUaGtxNG5TRE5NM3VJNVJLSGJ6cjkwWG85TzhMVk1rb1kxTg?oc=5",
+      "facts": {
+        "domain": "Penasultra",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmipgfbvv95cuxnuk51dlvuymqtvgtyr1z1su8ydjfzcuj6oefrbwfywe9iule5rkhoskw4bwr0tzhcx21im1hncej0mmzrmxhrtlm0nk5awu5kv1z4uvnjm3lonjhouwvva1vnqzroatq0rwh2ddhws3ozsthzm0phtnz2b0drmu81mefymlvrx0rzeddfrdhzu2zxu3vvmxnrd2c",
+      "type": "news",
+      "observedAt": "2026-12-25T23:00:33.000Z",
+      "title": "Ada Dugaan Tebang Pilih Karhutla, Relasi Sinarmas-Jokowi Dan Raja Juli Jadi Sorotan",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-10",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUk51dlVuYmQtVGtYR1Z1SU8ydjFzcUJ6OEFrbWFYWE9iUlE5RkhoSkw4bWR0TzhCX21iM1hncEJ0MmZRMXhRTlM0Nk5aWU5kV1Z4UVNjM3lONjhOUWVVa1VNQzRoaTQ0RWh2dDhwS3ozSThzM0phTnZ2b0drMU81MEFYMlVRX0RZeDdFRDhZU2ZXU3VVMXNRd2c5VGtuZ2t4VVNHaC1R?oc=5",
+      "facts": {
+        "domain": "Maklumat ID",
+        "topic": "Kejadian & titik api",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiwkfvx3lxte1va2zgenrbt2xta1vmcezgm1nht2qtducyuli1mmv5dvnuduhucxl5mgf2x0l6bxpxagi3dme2zvlzr2xyuvlxus0wvhfkemhjyudjq0fznndlqq%3Foc%3D5",
+      "type": "news",
+      "observedAt": "2026-12-25T23:02:00.000Z",
+      "title": "Gempa Magnitudo 5,9 Guncang Perairan Toli-Toli",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-9",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1va2ZGenRBT2xta1VMcEZGM1NHT2QtdUcyUlI1MmV5dVNudUhUcXl5MGF2X0l6bXpxaGI3dmE2ZVlZR2xyUVlxUS0wVHFKemhjYUdJQ0FZNndLQQ?oc=5",
+      "facts": {
+        "domain": "Peradaban.id",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmirafbvv95cuxovtq2tw5letltszzfr2nhay1zsf9ortzvcznhnkhpak5tnhhry2drejq3eus0b3pqavzta2qzuly3tg41bdv2bdzqbm5tu19hqujcd2i1egvkuxy3n1plujvsefe2agvqq2cztmvstzdzmhp3u2jlek5eexdztehvwwr4v2zxzll0qzrlq1jmuuznegj5vdjvcth",
+      "type": "news",
+      "observedAt": "2026-12-25T23:04:52.000Z",
+      "title": "BMKG: Sejumlah wilayah Indonesia berpotensi hujan ringan pada Sabtu",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-8",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTQ2TW5leTlTSzZFR2Nhay1zSF9oRTZvczNhNkhpak5tNHhRY2dRejQ3eUs0b3pqaVZTa2QzUlY3TG41bDV2bDZqbm5TU19hQUJCd2I1eGVKUXY3N1plUjVSeFE2aGVQQ2czTmVSTzdzMHp3U2Jlek5EeXdzTEhVWWR4V2ZXZll0QzRlQ1JmUUZneGJ5VDJvcThCQ1k2aExtSGdqT0VXYmswRVYy0gGvAUFVX3lxTE50aTVRcmF1SHd0ZVdRUThLUFl5VmtzbEUtUkYzVjFMcHpJTmV2TWYwOGtJMV9mSWVoazROT01RTk5CYUE2MDdCcDI3YjdtYnAzdnZQZmlCM1c5Um5ac2lQZUNyTVZEdGhqR1lZdVRIelk1V2tHVnFoUlB1Ym5HdTJUaWx3bWI3cjJLSXZfUExISFpqS2tnR1p3cnFxNGJSZk1uRXRtWGVpSThrTWRCSmM?oc=5",
+      "facts": {
+        "domain": "ANTARA News",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmilafbvv95cuxnmktfd2rfothqtu81tjjnm3brdkttzw1yrhdxzm96smjldwvfb2vswjjucdk1m0nwvhn5rlp0svzwulviuwhnwliymhnlruv2ddzjbfhtduq1mnzxwhbubux2aglmn2d4ekswmkrcwwrpb0tsr0xib3o5nvhvlw5xemhxsza2ndjru1zjuvfpmc1wbgjn0ggtauf",
+      "type": "news",
+      "observedAt": "2026-12-25T23:12:30.000Z",
+      "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli, Sulawesi Tengah",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-7",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMktfd2RfOThQTU81TjJNM3BRdktTZW1YRHdXZm96SmJLdWVFb2VsWjJUcDk1M0NwVHN5Rlp0SVZwUlVIUWhnWlIyMHNLRUV2dDZJbFhTdUQ1MnZxWHBubUx2aGlmN2d4ekswMkRCWWRpb0tSR0xIb3o5NVhvLW5XemhxSzA2NDJrU1ZjUVFpMC1wbGJN0gGTAUFVX3lxTE1zelpRaUM0VkliWnFLZEpfZndRNEhJNF80MFFlUWRJeEp5VW90Y2FRbmI5VXNxeUdjQnB5bUMtWWxzWlZYSUpwX05JenMwVENnNXFYRXNMaDJGdlZ0elRVUVVmUnZ2Q3dHLVlUWVNfSGM1NnBlMFZQbUpDdjhSWUVMUUM4cTR3YXR4Y0NrY1I3Rno2NA?oc=5",
+      "facts": {
+        "domain": "MerahPutih",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    },
+    {
+      "id": "news:https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2Fcbmiugfbvv95cuxqwkdxse9cwnrhdvezz2dttw9utjlttdq4thz0tk5qa3pmqkdkmha1nvz2quprd1g5tweyyllumulgchbvuxpvqvy4a3zvmk8xy3lcveiyes0ycvnkdfprt09hyuhlquhqtwxmquzoczzlcvnzvvlqukhnutnhoupfyvbynvfln01jmhqxazexm1nstuz2r0jpx3z",
+      "type": "news",
+      "observedAt": "2026-12-25T23:15:58.000Z",
+      "title": "BMKG Peringatkan Hujan Petir hingga Gelombang 4 Meter di Sejumlah Wilayah Indonesia",
+      "description": "",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "referenceId": "ref-6",
+      "referenceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkdXSE9CWnRhdVEzZ2dTTW9uTjlTTDQ4THZ0Tk5Qa3pmQkdKMHA1NVZ2QUprd1g5TWEyYlluMUlGcHBVUXpVQVY4a3ZvMk8xY3lCVEIyeS0ycVNKdFprT09hYUhLQUhQTWxMQUZoczZLcVNZVVlQUkhNUTNHOUpFYVByNVFlN01JMHQxazExM1NsTUZ2R0JPX3ZwRTlkY2twSlJpb1VVbVpvRWJEMUVoRVMxcGlKeElrTnc?oc=5",
+      "facts": {
+        "domain": "gebrak.id",
+        "topic": "Gempa & tsunami",
+        "country": ""
+      },
+      "wordingIsSourceOriginal": true,
+      "recordKind": "media headline; not independently verified by this feed"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "asmc",
+      "publisher": "ASMC",
+      "title": "Regional haze situation report",
+      "publishedAt": "2026-10-22T09:48:00.000Z",
+      "summaryId": "Kabut asap lintas batas sedang hingga pekat dilaporkan di sebagian Semenanjung Malaysia, Kalimantan, Sumatra dan Sarawak selatan. Kabut juga diamati di bagian Papua, Maluku dan Sulawesi.",
+      "summaryEn": "Moderate to dense transboundary smoke haze was reported over parts of Peninsular Malaysia, Kalimantan, Sumatra and southern Sarawak. Haze was also observed over parts of Papua, Maluku and Sulawesi.",
+      "referenceId": "ref-46",
+      "referenceUrl": "https://wis2.asmc.asean.org/regional-haze-situation/",
+      "inReportPeriod": false,
+      "carryForward": true
+    },
+    {
+      "id": "nea",
+      "publisher": "Singapore National Environment Agency",
+      "title": "Haze situation update",
+      "publishedAt": "2026-10-22T10:00:00.000Z",
+      "summaryId": "Kabut asap dari Kalimantan dan Sumatra teramati di kawasan sekitar Singapura. Sebagian berada di lapisan lebih tinggi, dengan pencampuran terbatas ke permukaan.",
+      "summaryEn": "Smoke haze from Kalimantan and Sumatra was observed over the surrounding region. Some haze was at higher altitudes above Singapore, with limited mixing to surface levels.",
+      "referenceId": "ref-47",
+      "referenceUrl": "https://www.nea.gov.sg/media/news/advisories/index/haze-situation-update-22-october-2026",
+      "inReportPeriod": false,
+      "carryForward": true
+    },
+    {
+      "id": "bmkg",
+      "publisher": "BMKG",
+      "title": "Jakarta smoke observation report",
+      "publishedAt": "2026-10-21T08:35:00.000Z",
+      "summaryId": "Siaran resmi BMKG menyatakan citra satelit melihat asap sesaat memasuki Jawa bagian barat, termasuk Jabodetabek, pada 16 Okt dan mulai menjauh pada 17 Okt.",
+      "summaryEn": "BMKG's official release says satellite imagery briefly showed smoke entering western Java, including Greater Jakarta, on Oct 16, and moving away on Oct 17.",
+      "referenceId": "ref-48",
+      "referenceUrl": "https://www.bmkg.go.id/siaran-pers/bmkg-asap-sempat-terpantau-sesaat-di-jabodetabek-kini-sudah-menjauh",
+      "inReportPeriod": false,
+      "carryForward": true
+    },
+    {
+      "id": "kemenkes",
+      "publisher": "Ministry of Health of Indonesia",
+      "title": "Health-impact report",
+      "publishedAt": "2026-10-22T12:06:00.000Z",
+      "summaryId": "Angka kasus ISPA adalah laporan kesehatan kumulatif, bukan jumlah penduduk terpapar dan bukan batas plume.",
+      "summaryEn": "ARI case counts are cumulative health reports, not counts of exposed people or plume boundaries.",
+      "referenceId": "ref-49",
+      "referenceUrl": "https://www.kemkes.go.id/id/kemenkes-kirim-tambahan-masker-rumah-oksigen-diperluas-hadapi-karhutla",
+      "inReportPeriod": false,
+      "carryForward": true
+    }
+  ],
+  "references": [
+    {
+      "id": "ref-1",
+      "publisher": "NASA FIRMS",
+      "title": "NASA Fire Information for Resource Management System",
+      "url": "https://firms.modaps.eosdis.nasa.gov/",
+      "sourceType": "satellite fire-detection data",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-2",
+      "publisher": "BMKG",
+      "title": "BMKG earthquake information",
+      "url": "https://www.bmkg.go.id/gempabumi",
+      "sourceType": "official earthquake feed",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-3",
+      "publisher": "NOAA / Pacific Tsunami Warning Center",
+      "title": "Tsunami bulletins",
+      "url": "https://www.tsunami.gov/",
+      "sourceType": "regional official bulletin feed",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-4",
+      "publisher": "PVMBG / MAGMA Indonesia",
+      "title": "Volcanic eruption reports from observation posts",
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
+      "sourceType": "official observation-post feed",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-5",
+      "publisher": "Google Berita, edisi Indonesia + edisi negara tetangga",
+      "title": "Recent-news aggregation feed",
+      "url": "https://news.google.com/",
+      "sourceType": "secondary news aggregation feed",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-6",
+      "publisher": "gebrak.id",
+      "title": "BMKG Peringatkan Hujan Petir hingga Gelombang 4 Meter di Sejumlah Wilayah Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkdXSE9CWnRhdVEzZ2dTTW9uTjlTTDQ4THZ0Tk5Qa3pmQkdKMHA1NVZ2QUprd1g5TWEyYlluMUlGcHBVUXpVQVY4a3ZvMk8xY3lCVEIyeS0ycVNKdFprT09hYUhLQUhQTWxMQUZoczZLcVNZVVlQUkhNUTNHOUpFYVByNVFlN01JMHQxazExM1NsTUZ2R0JPX3ZwRTlkY2twSlJpb1VVbVpvRWJEMUVoRVMxcGlKeElrTnc?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T23:15:58.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-7",
+      "publisher": "MerahPutih",
+      "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli, Sulawesi Tengah",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMktfd2RfOThQTU81TjJNM3BRdktTZW1YRHdXZm96SmJLdWVFb2VsWjJUcDk1M0NwVHN5Rlp0SVZwUlVIUWhnWlIyMHNLRUV2dDZJbFhTdUQ1MnZxWHBubUx2aGlmN2d4ekswMkRCWWRpb0tSR0xIb3o5NVhvLW5XemhxSzA2NDJrU1ZjUVFpMC1wbGJN0gGTAUFVX3lxTE1zelpRaUM0VkliWnFLZEpfZndRNEhJNF80MFFlUWRJeEp5VW90Y2FRbmI5VXNxeUdjQnB5bUMtWWxzWlZYSUpwX05JenMwVENnNXFYRXNMaDJGdlZ0elRVUVVmUnZ2Q3dHLVlUWVNfSGM1NnBlMFZQbUpDdjhSWUVMUUM4cTR3YXR4Y0NrY1I3Rno2NA?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T23:12:30.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-8",
+      "publisher": "ANTARA News",
+      "title": "BMKG: Sejumlah wilayah Indonesia berpotensi hujan ringan pada Sabtu",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTQ2TW5leTlTSzZFR2Nhay1zSF9oRTZvczNhNkhpak5tNHhRY2dRejQ3eUs0b3pqaVZTa2QzUlY3TG41bDV2bDZqbm5TU19hQUJCd2I1eGVKUXY3N1plUjVSeFE2aGVQQ2czTmVSTzdzMHp3U2Jlek5EeXdzTEhVWWR4V2ZXZll0QzRlQ1JmUUZneGJ5VDJvcThCQ1k2aExtSGdqT0VXYmswRVYy0gGvAUFVX3lxTE50aTVRcmF1SHd0ZVdRUThLUFl5VmtzbEUtUkYzVjFMcHpJTmV2TWYwOGtJMV9mSWVoazROT01RTk5CYUE2MDdCcDI3YjdtYnAzdnZQZmlCM1c5Um5ac2lQZUNyTVZEdGhqR1lZdVRIelk1V2tHVnFoUlB1Ym5HdTJUaWx3bWI3cjJLSXZfUExISFpqS2tnR1p3cnFxNGJSZk1uRXRtWGVpSThrTWRCSmM?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T23:04:52.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-9",
+      "publisher": "Peradaban.id",
+      "title": "Gempa Magnitudo 5,9 Guncang Perairan Toli-Toli",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1va2ZGenRBT2xta1VMcEZGM1NHT2QtdUcyUlI1MmV5dVNudUhUcXl5MGF2X0l6bXpxaGI3dmE2ZVlZR2xyUVlxUS0wVHFKemhjYUdJQ0FZNndLQQ?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T23:02:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-10",
+      "publisher": "Maklumat ID",
+      "title": "Ada Dugaan Tebang Pilih Karhutla, Relasi Sinarmas-Jokowi Dan Raja Juli Jadi Sorotan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUk51dlVuYmQtVGtYR1Z1SU8ydjFzcUJ6OEFrbWFYWE9iUlE5RkhoSkw4bWR0TzhCX21iM1hncEJ0MmZRMXhRTlM0Nk5aWU5kV1Z4UVNjM3lONjhOUWVVa1VNQzRoaTQ0RWh2dDhwS3ozSThzM0phTnZ2b0drMU81MEFYMlVRX0RZeDdFRDhZU2ZXU3VVMXNRd2c5VGtuZ2t4VVNHaC1R?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T23:00:33.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-11",
+      "publisher": "Penasultra",
+      "title": "Gempa Hari Ini di Indonesia: Toli-Toli Diguncang Magnitudo 5,9",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXN1N2JGWThkOWtrTnlBOGtpTGNhUzlBOTk4dDJ2bWV1RGFQMHdOWmNVZ0pjbHJSVy1aNlpwYjhOYjdZVktNZlVJZ1dMbndMSXVCeW5seENrUEZQRGQ1dTFnMDhJelJMMWVUaGtxNG5TRE5NM3VJNVJLSGJ6cjkwWG85TzhMVk1rb1kxTg?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T22:41:58.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-12",
+      "publisher": "Anadolu Ajansı",
+      "title": "5.5 magnitude earthquake strikes Indonesia's Sulawesi island",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS2ozYXdNa0lwYjVBcTVINk4yMEFVZHZtV0tQMGswX1BUNWoyN2xLWHFNS1BFeHc4bkFXSnVueTBfVDRsZUN6R3Qxa1hkRUJrdjVBeEJISlh4QlYxMVphczdLVDg2RWFkNG1uVjgyNHk4QUlJV0hETXNxajMyUlZwY0syYk5NbGhfSWRpeEtFRmFNWlpOcW8zZUVVQnNHYnBVNXc?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T22:31:50.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-13",
+      "publisher": "Reuters",
+      "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T22:15:55.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-14",
+      "publisher": "Peradaban.id",
+      "title": "BMKG Prediksi Hujan Lebih Basah pada 2027 di Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMm9lRDFJQjdiNkRvX0h1RnNQeWpMem95Y1N4RTFpamFtc1BRZVR6NklmNGxidlB5RXJVLXotdzYwTGlYRU1JellBczM2Z3FsVmdMb3ViaGE1ZGhoS1FIdkR5czlNdw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T22:06:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-15",
+      "publisher": "Kompas.tv",
+      "title": "Peringatan Dini BMKG Gelombang Tinggi Capai 4 Meter 26-29 Desember 2026, Waspada Perairan Ini",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEZzUEFyU2J6Z1NRNlBndjQ3R3BLUGRFcjNQOWlxODBNSUZ6LUZCdkpfUjIwWjFkRklIc3JfdENvODR0WjhjSURfUzdPTGQzU1BkOTU1eUNyN0p4TU1ndkJSUGtVa3ZUbk1BS1FmTzE5MnAxeUkwV0lvMGNvVUZlTUczOURINF9jeXM4SWludUktX2QxSGNKUVVzY20wTHVFTUFuTmgxLUNTNDFaeDRERmlvN0I1Q1Rvc3JIVFJ0VjkwSXJuUDdHM1luOUVtd9IB0wFBVV95cUxNNjA2ZlAxdFlGUk9QSjAybXFVOF93V1drdUsxZnktQm5tMmpCYWNoMjN5S1R2bTk3ay1xUkVGYzh1c1phNWgybmNFUk9yZFMzOVVCcFdRWVFobGFNRS1WQWFTUHFHSGg3bDNBM3QySDZxblRzZC1nWXR3eGJIUE5ZcFZ3NUVSZW1UYXdrUGx3cmFRenJOeW9PZTNnNVhldTNCTDFkdXpGOEx1bkhEZVRpUGpaTk5ZRF9fdUl1NklCMXhlU3VwTlFITXJKWFVEMk00cTlr?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T22:05:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-16",
+      "publisher": "وكالة الأنباء السعودية",
+      "title": "KSrelief Distributes Food Baskets and Personal Care Kits to Earthquake-Affected People in Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HOURkQVFGRFlCdEwzbWE1UF9HM1hlYUdldEZ4Z1ZtdEprT05ia3AwMDg4WXRMcGNmRmV6SWlfS3p3ZmNvdk5rQjJn?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T20:55:15.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-17",
+      "publisher": "Tribratanews",
+      "title": "Polri Ungkap 72 Tersangka Karhutla, Penegakan Hukum Dilakukan di 9 Polda",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUlKcE9sdzZZX2dWNnRtWlNTSUNNSjRnOTlWSkdmZWt5NjVYOFRfdEdZeWRWR18zZnlOV0tGNE5xSjlzeThDZzBWWDlJaTVRSG0xaG9VOXRVTWJzOGlxTVZhWk0xZGlXd09JeE5oQVBaNGxUUU1XWlRua1N5Z3A2UTB3OHg0UU9KaVZyZHJKR3ZmYTJKVlBwbUR2eXNITFJGVEtXRk5KVVEwNWM2cm1mS0hn?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T19:08:28.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-18",
+      "publisher": "Kompas.com",
+      "title": "BMKG Prediksi Puncak Musim Hujan pada Januari 2027: Kebanyakan Ada di Jawa",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWJQbi16a3VoSTloaW5vTzF5SjNReENEUHdJV3hqTzJGQWFBeWtWeDBsSWxSTVUyYnNZNTNYQ1pUWG5DRDZJWWE2RFJpSmdfdmluaHlXaHBxZUZGdjBNZy1oNTFQVXN2NzVZdC1aRGNkSnlBYUE2a2tMaDFtOV9veXl2eDVMbjJfV1ZqLTdDZ2JOSlJHRm5QM3NMdXBnbzNRbFNFR1hkXzRqRkRlcWFQYUp0U0RyLUJwRmVmWGxyaDdSRjZP?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T15:17:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-19",
+      "publisher": "Penasultra",
+      "title": "Kesiapan Menghadapi Tahun 2027: Dari Proyeksi Iklim BMKG hingga Penutupan Jalur Pendakian",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ibnZwYlFmcEY2QVJteVRrWGdub1hhYllqREdxOVo5dlI0XzhCeUtVeUZpM1p1Q3FPcFAwRk5YZkl6OFpKMFBiMlA4Um1JWFFIR0dTejBMTHNqb1pUMDdCZjdpdmg?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T14:08:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-20",
+      "publisher": "Good News From Indonesia",
+      "title": "Pohon Natal Karhutla dan Memori tentang Tobat Ekologis Paus Fransiskus",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMnZWT2hxenBFbi13WGwwQ0JoNTlQbDNXdlBrQ0l6a3p1ODliYUJDOG04WUxyUlNkaHBRQVlVR1ZOSnpPQWs3dm5fNy1iMXhNc20xaG8xS29BTkJ4V3I5NFUyODBnREQ1cUdKeWw1Yy13SGh6dTNHWmZZYncyQkh5WVdjNkhNLVdIU3h6ZW1nd3FQLU8tczB1b2dpa2VBbXJ4RFhBMkxKRlJwUlItYmZ3Z0tvZ01vRE9LQk5sVEgzcDVYaG9la3N1YlpwR1k2RGQ0?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T13:58:54.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-21",
+      "publisher": "CNBC Indonesia",
+      "title": "BMKG Ramal 2027 Lebih Basah, 47% Wilayah RI Diguyur Hujan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUo2M2h1aVdsajlIV3BUVGNLc3M5eU9lR2xqeW5SX19oRFcxSHVEUVpJaldZWVpJVTZZQThFcHc4S3Z2TjJZX1QtNl95Tm1IOThTZ0lxNlpxV2tGLTA2M3FjN1ZBTWVOa2JIMkVsYUxvam51aEF3UkNMbkoxUUhkc3hjZEZQTk1QQk03RGo4bUNmazZVejdaX0dMOHlYcTB4TkN4bUxfZHlvYzU1V0hKa2M0bk7SAboBQVVfeXFMTThpemFiY2pwbDN4WG9nUWljLUk4M1pYbUdOSGJJT2pVWEZ1Wkw4Y19SaDZndkx6YjFxM3ZmQkNaRWtveTd1S0JXMDRnc3pGSFV2eE1Db1lzQlRZeHcxc0xEN3JJdGFKRmRPWGFQZzJwY1lUQUx5a1BxSTJkcTBVNHcwOWVfOWdMVUpNYWNDN2dfaTJwdnBWZmt4WUQ3dDVULWUwaTI2djZWTndRUWoyVXZvTm5NTVNXc0dn?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T13:10:22.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-22",
+      "publisher": "Website Resmi Polri",
+      "title": "Tingkatkan Kewaspadaan, Brimob Sosialisasikan Bahaya Karhutla",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWttRnNGS3U3OXlOMHRBalJaUGdOaGtWN2doWDZGY21EMTN2LTlFZzN2SDJObjBDdnlIeXVDbjNxbDNnN0g0WUhmR3VqOUZmbXdOclVOa296Y3ZTSlNhb3RkbWhUT0NhajM4dnA0ejBjb2NxaDRsWXlKUXdYNjNiS0U5bk5sR2oxemxjQXJnU016enBNSk9mRm8xYw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:59:53.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-23",
+      "publisher": "Website Resmi Polri",
+      "title": "Cegah Kebakaran Hutan, Brimob Sambangi Warga Kelurahan Nalu",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTFwMFoyeG9qVG5oNzRBaGFMN19CX09oYTFUMmxrS25XMkI3cHptN0xLUnZxRThHNWNSZkI5WC1zWGJyYmwxdWRWR0g1cVNMeW9kVzlkSjFGQ1UwMmwtRklWRXoyaTV2eFdLczQzazlGVm41SFFnYS1rY29ReHpOZHA1VWxZN1pHQmFsTUkxSVdfckNMbUpLRw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:49:53.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-24",
+      "publisher": "ANALISNEWS",
+      "title": "Cegah Karhutla Polsek Kapuas Hilir Himbau Warga Untuk Tidak Membuka Lahan Dan Kebun Dengan Cara Dibakar",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3lkMmlIZVBGdnFqTThZYmN2RzZLcXlMbVVTb2ZIaDVwd3hDVDlPVHdfeDREd3RJT1NIUGtkR282YWY3WUZqcTJCeGlrRnZ5QlVldm9nclM2WlFDOGkwTkNRY2o3cTlrbnNkWFczNGthbVA0c0NGdDF1c2lZN2tHVVljSmpDem10Y3JER0xsdnJFbUN0N3N5R2VTT1M1RUplYXlnT1J1SUxsR2pRdFhKd0JfaFY1Z2poT3NfOGFiZThTSk03ei1yODZ4RWg4ZWlsTzdKMGd2OUNpVkJRUHplOGRhN0U?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:30:03.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-25",
+      "publisher": "REQnews.com",
+      "title": "IsonAI, AI Asal Indonesia, Kini Terhubung ke Data BPS, BMKG, hingga Bank Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWZ1QUY1RWZhZTlnM3BjR1R3S0NQNjd0eVJMOHVBeHdlOVEwdnNDa19rY3JsY0xhSzdmem5ER1JfczJLNEl2THo2eXczU1JXSXdUTmU3OG9RX3BkS3h2SHFMTjk0eGZRWDdTb1hrMi1qNnhZYVBFTk5fMUFnWTdGRzduUVpPaDJSTHMwQ3V3Nks5OTRkWTZIMDByYzJaLVRqZzVxNmtKVkpHSmxIM0kyam8tQ0lmSjI3bHhR?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:30:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-26",
+      "publisher": "ANALISNEWS",
+      "title": "DALAM UPAYA PENCEGAHAN KEBAKARAN HUTAN DAN LAHAN, PERSONEL POLSEK PULAU PETAK SOSIALISASIKAN SANKSI PIDANA PELAKU KARHUTLA KE MASYARAKAT KECAMATAN PULAU PETAK",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPWEJDRzRZaGc1UlEtWklPaE5SRE12ZEhYUERNeGl4UHc4UThpbkdEMTR6R21FMUdFdW1kY0ZlLXRuaHNOVER1Zk9SQWZ6NFpkWmlXWnlTdjNwVzN5YVB5Rjd0ZEdRZzNZcjNnMFJlV1p1U3FrR2RISXBlSFM5Z3VEUlpTWkx0WV9YWTZRY1pLUDlNZXhFQjFCVWpwYnQzazdHV25Rc0tyVUQxM3Fway04TzBqaTFseXprZjEwVGx4MUpjVW84OVBtZnExeldISUhxaFZGZkRfUk5OVjQ0eV90dUY3el9FQmViWUxsVk5BY2tsY2xvVnVQQlZfUzRvUWQ1NkJFRUloeGs3b1VCLWpiNUJOVnpHOXZJbFN2dWtnMnhYNC1ROWNtQ3c2dFBTTE52UUE?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:24:06.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-27",
+      "publisher": "ANALISNEWS",
+      "title": "SOSIALISASI MAKLUMAT KAPOLDA KALTENG, AJAK WARGA CEGAH KARHUTLA DAN PAHAMI ANCAMAN SANKSI PIDANA",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQWtrTzQzZFNmaTlWa1dBVUd1N1pMUC11ZEUwLXUzRDVJSk16cHYxeHNsVXBzM1pkeUJWS051ZGdMdjZlUGZzb2x5azJ6ZnRWR0ZIWUdqbERaamRlblJNSlBQdlNsYkNEMVFCbXpPeXMxcHFlRms1YlNxa2trNlExb3NjRV9paktLcEJxUTZScjRKb1Y4SVdmRkkzeGRWRzVUQmJTSVhiTV9FSmMtSmVtTU5waVA4REh0bG5DS1lGSElRYU1SWFk2aHQ1ajJaRkx1ek43NEFkeVVQemZMcEE?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:19:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-28",
+      "publisher": "Kompas.tv",
+      "title": "BMKG Pantau Bibit Siklon Tropis 96P, Hujan Sedang-Lebat Berpotensi Guyur Maluku dan Papua Selatan",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVk56aW9MQ29DSVZ2d1FicW1PU2hrNkJnWnlrMTNnaXRUWHNoNUhGcjR1SnFkODNiWTRHY2FlbjMwX29aOFRwNzRkV3VPSTVPX21CV3pmamxJQnU3bXJ1SldCdWdwaUdSNDBaTUNOcDR6TnZHU3FPTFJzQ0VIN29lT042bTFJV0JxS2Zma0FIcm1hd2Z5U2I1X0JPVTZuOU5DdVA5M0wwTHM0bVowS09lYUFBVjBRSG9kcTdCVGlRX2ZxVlVfVlNSeXcwamFsYmJYUUVN0gHYAUFVX3lxTE9ERjNOM2dGT2pza3ItODBCTWlYN3hWRFRTVTlmajZ1d3dhMlRRRnoxQkl5TXlkODF2LW5fc19zQ2VndGEzT1MxQ1B5SkxfWTNLVVZiNzJaMlVnOXdYc1BMUVc2UlBwTFltS0cxSDBFdThidXNMTVc4Q2NSamF0dG9KLWkxWjJDVHhrOFl1TURtZGxsUFgtbUJaM3RDVUx4R1REN2ozMnBZT3FZa1plOVFZRnhDQkViTUJsUDIyVnRpZ20zUGVfQ1lhc2s2VlYtM1l1c21EYU02WA?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T12:10:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-29",
+      "publisher": "TIMES Indonesia",
+      "title": "Kebakaran Hutan dan Nurani Manusia yang Kehilangan Amanah",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjJ1dWItRVcwclctWEIweGZRU2tNbXM1SUxpQzBTaEctOTRmZkc2eXVTRUxTXzZhYndXX0VWZEd0dE9kM05oLTZscU93aUlZOVl0X2VTblNpYnU2V19qMkk2WHFXd1JTenBfd3duTXJsMmIzYjdUbk9Tem5sbmJ2UHdKN3BpS2x1ajcwaE83d3pVTUlZLWU0MEplUWdLaDJZbkpKRFlreVRvQ3RLME9PVmlqaXB1ZGNNck1Xaw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T11:33:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-30",
+      "publisher": "BBC",
+      "title": "Pohon Natal karhutla hingga dekorasi sawit di sejumlah gereja",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CUHlKR0kxRV9NQWpqN09KQ3hzeUkxRWpaVmhPc1c3LWQ3dmVRQ2hsUF8xX1ZQb1R0YWVmSm01RFc5OUo4dmVTWlN5R29qVGg5ZlpELVBCQS1wY3lPQUNSQ01B0gFnQVVfeXFMTzVmZTZTS0NPU2FTb3E1T0ZmQ2dvcWJXcVNTWXdtMTlZS01LaFFMc19BcXVpVndYQ0NCYkwyUEp4YjRwZkk0Yml3ekt1UHh3NVNSbzhKSDdNV3hYVnFVY1BvVFFCVWpKZw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T11:21:12.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-31",
+      "publisher": "https://www.humaspolreskh.com/",
+      "title": "Cegah Karhutla, Personil Polsek Bunut Hilir Gencar Laksanakan Sosialisasi",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFBKZlFNSEpIdmpIMW9mY3dIWUxNY29HWXBnU1lzVHdkelY2blFXVWRjcE1mN2FMRVFUWEliOFpad1hoeUVvUXVERk9VVlllSnM4d01LVDBBYnV1dC1JWmxFWXJIQjB2anhCazNFRU9mMDFsSWt6MHR3ZnN1M3hWcElsZ3UxSzA1alU2dkJLMjNUOUU?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T11:09:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-32",
+      "publisher": "ANALISNEWS",
+      "title": "CEGAH KARHUTLA, POLSEK SELAT GENCARKAN PEMASANGAN MAKLUMAT KAPOLDA KALTENG.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZUswcko5YnY5a3hpVkUzajlmRmYwN21KWTVFazZjQThEOXNJWG9MVHhseVB3NzlkMXBjaFk0SzdWUi1aNm8tUTVOM1JNMy0tRTdaaVlZTW1PTXp4WWFLS3NYN3JrdFpaSlVQMENoaGJzYWt3SkdKMlRvVWJjSkZkNjY4Sk5sM2thMTcxUkNiMUM4OE9rS3VEdHBJR2Jrd3ZRZzJvYWxRYzNJMVhIdmZINXlDbXBQdTFZTnpwUFVGLVE?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T11:05:02.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-33",
+      "publisher": "AFU.id",
+      "title": "Dari Abu Karhutla hingga Pohon Sawit, Begini Cara Gereja di Indonesia Memaknai 'Kegelapan' Natal 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMjYydERhNEgzWTg3WkRpYVlCVTBucGtQS0l1dlNBYmNfR3JNUUNWdy01OVJHWll3N0RndFhXbEpUdHBMMVEtSDZEYmxWazhzTENXYmMyWGZBRlN4VHNfNG8zRlJucFI0N3BMX3VJYmVnNm00NWJsUWlvTDRhNFo2Z0JXbWJ4X1ZYdjMtU2E0eE5SMHJlYThYYlYxYW8yVzdqUUFaM3FuS2liSG9SRndWalFsSW5tZnM?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-34",
+      "publisher": "Tribratanews",
+      "title": "Presiden Prabowo Minta Penyelamatan Warga Jadi Prioritas Utama dalam Penanganan Gempa di Sulut dan Malut",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmVnUjFUS0gwcmlaelZWS3Rtbl9kN3NMYlZKejhYUng3allMRTEwOWlsVHhqSXhYN0FBekNxZ3Q1dGNqb004Q096SngwSDNRSWNtLVJyUnd2M2FqTUU5V2xCLXhZeDR2SUhRZWlOdHVBRGVOeTdqTUlHTEdkbWtLdlNXdHhleXlUUnpTMTJ2R2ZLaVN2Q0gxX050engtTVE2N2tweFJuLWJ2dTlKM0Z2Tm5UMDdDbzlmVnEtR2xyS0IyNXlFSHZoOHRZZnlncjdoZ1hPbzBpZ2pScDhGOWc?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T10:54:57.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-35",
+      "publisher": "Kompas.tv",
+      "title": "Peringatan Dini Gelombang Tinggi 26-29 Desember, BMKG Petakan 29 Wilayah Perairan Terdampak",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQW1iN21mSW44TFZnWVRRcW00WWhILWJxZEpKN3dxcGxqYmxQUjlKemxrUzJzVUh4TnFXX19xZ1lQRmRUVnpIZHJrRFlWVkx3elhpSEN5T2tJeEVxMXZaaEZyZkZTa0xuYkhBcnR4T1FlWGthNFp4OFZfVFg1SHlScS1BaVRUT1cwSUdtOWJCbWhFWmhSRWllZlFqZWNBZGx4STJfcy00cWhfZGYxZ2ZsNzZNbERvWml1ZG5tSEZBR1R4SGVDVFRTRU5Tb9IB0AFBVV95cUxOeGRVM2JkcVpWM1p1YTdDaWh5aDJRaFlqN3JhcVYwZk1UYk5aODJla0duTG5jMHlBbWI1c0czT3lKdUVMbm1kelVCTU9IQ2s4ZnQ0d3ZLY0dxSk1GUi1GdlpHUThsTUVxem5CbmtxNk9zMHBPZ3AxS1QyY1QzblBBZGFHQk5rWE9kWnRiV0szWHlCM09Pd1EtSHVrZExGYlBGc3RNUkJoZUpMbDFyUlZyb0RLd1RkMnFrX0ptLUR3eE9sTDFLM0RCYVNBTFVqa2ZQ?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T10:45:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-36",
+      "publisher": "Ujaran",
+      "title": "BMKG: Sebagian Besar Wilayah Indonesia Berpotensi Hujan Saat Natal",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVk8wNlVXd1B3OTBDbmdLVlRocFZFYzNycGM4bUxUcVI1cDdKNWE1X20tc0djamNhQm8zYnhRbk83Ykp5RVU2WEdxVU1BMXhwcnpodzhYT1M4RzlqemFEWFktYVRsb0lVQThNMlBhTkk1bEVYUmtDRERPOUpDUXpJVg?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T10:42:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-37",
+      "publisher": "MetroTVNews.com",
+      "title": "Kaleidoskop 2026: Erupsi Anak Krakatau dan Meluasnya Sebaran Abu Vulkanik",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWk1aUNvbUljNGpBeDVTNmpFWHAyYWpkTHJjQy1JNXBDSW9KQy1NNzFFcDZTaWYwZERNMlFUWDFzWW9TRUd5WUk0Y0l6WmJpYmwwTFgxVFJGTDBfanlta0dlM05MTF9YcUhldk5SOGVFYmtWdENWU2tGczRCMkY0WTF1dFF5ZGF1NENfcTk4M3hUYzVUR3JDb01XY3JRUHJ0TWFieHRXV0p1cmRCeHJEM1ZMSUs?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T10:00:10.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-38",
+      "publisher": "Tunas Hijau ID",
+      "title": "Mengenang 22 Tahun Gempa dan Tsunami Aceh: Jangan Abaikan 170.000 MD",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXU3TXR1YjFmcmZZWDQtS0t3cHpUT253TnlpeG9Ea1lyeFNJSFNQcFA4VmlwVE1pUXdSdXM1cGYtMW9EeFZfYWRCZ2ljN090aDh2dFZvMVdyem9MUWx3TllBZEw3WnNsaXNsT2xnUmx3aVc5V0RQeW9veml2SUo5eFZZQ0ZybVFBZFdvWVFlSjdXSU11?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T09:43:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-39",
+      "publisher": "Jawa Pos",
+      "title": "Karhutla 2026: 290 Satwa Liar Terdampak, Habitat Orangutan Terancam",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnFsNGJZTk9hR1U2SHB6aVdhREVTRC1VVzJPQ3Z4eU84MFlKX2ZZZHhzOVJ2SC0zTGx6dng3TmItc0VpTVQxZV85VzJLaFFheXRKYlNjS1gxeWtQVU9JWDlGbVpGT2dJbjRqdm1fbFhDRjlmdTFudEJtZ2dkUWU5bzJtN3J5QTQzUm9hYmZncnFlMDRLTUNaQ1V1aHpsaFM3V1B2VW91ak1kNkFwRzFLNUUyM0xnRUhkQ2Q2TdIBwgFBVV95cUxNcFU3S2ZMZi1wQXI5cUpaT2d5eTlnYzU0dGxrRzZvOWFfUkFDdW5FVW9GZ0tRN1VEV0lHMUxhU3lGUDBZUm9xMGNqTXdLSVZIaFc0Tmh0djFQZHU5RHF2M3N5VUtISFdxc29uOGl2T2JkWnk5VXQyODhjUDF2SVRWc1lZU2NkVENBSTlVb0hITEhTTTcxWXFLX0FPOWxMNUlzbUFyVloteEhCV24xdzB6TW1uODNCeXc3SWtXaE5PeHlwdw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T08:30:18.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-40",
+      "publisher": "Kompas.com",
+      "title": "Libur Natal-Tahun Baru Bertepatan dengan Puncak Musim Hujan, BMKG Minta Kesiapsiagaan Diperkuat",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUsycDkwdUh6YWE5Zmlyd3Z4bnZCWnFWMFN5TjZkOVgyYUZyZEN4eHpGSUxkOGVNTHpURG85akJMWk5BYW5YeXhxdlcyVEUxaElzYk5oRzdjTGx1S21oWmRFZWl0WFE3ZXBfc3ZXbHhoUjJrSWJER3I5OFlGY1hjVFQxdEtmUEFnbHdXNXNwS2NtR0tsUmhhb3JkSTgtaVppX1RkbVlnNmY3ZFBlNkYxODNWMXRVSnhlUWVHaDFBT1I?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T08:13:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-41",
+      "publisher": "Bermadah.co.id",
+      "title": "Penanggulangan Karhutla di Wilayah Koramil 02/Sungai Apit, Jumat 25 Desember",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0NKaGRFV3pvNDRfNXo4TUNEOGVjZThnd2RsdEpMcklKT3IyVkFmNGx4cHRISU0xNm5JbkM5Y1ZKQ2IxRDZ6cFA0REFFM1k2UXpoRExYMDlJRnlHX3A2NTNZdXNJQUE5MXV2ZnNXbHNDQmFjR1c1bkpfeG81a3ppbmdFdDltcVdmeFlfMUl1NlVJU2drempwUll3bFR5OTB5bnJ1MThSY01HZlFTM2dxaw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T08:06:22.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-42",
+      "publisher": "BBC",
+      "title": "Karhutla di Papua Selatan ancam ketersediaan pangan dan memperburuk masalah air – 'Kami tidak punya harapan untuk mendapatkan makan lagi besok-besok'",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05dm1NaHZmekJsVmp5UXM1cnpNckRkYUgxR1NjX1BoWF92cS1aRTdXNlNTUVJVenEySF83SGhuWG9tcUMzR3JuUlhtWlR1SjhjUHhwMl85YmRVX1VYZGJvdldn?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T07:01:38.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-43",
+      "publisher": "CNBC Indonesia",
+      "title": "Peringatan BMKG: Waspada Gelombang Tinggi 6 Meter",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzktQ1ZIdzR4dVV3OXUwcjBjbG5JclFjc1JMNE1tcUJuTWhMOE1VY1lvaFNWcTFFcWlpNnREb3pKVXg3Sl9DdkFFcEVFemd0dmd3WGR6eW1CZEwzX05GSXJKTmpydkFIcTg3MnNZLXQzTlRzQU5sQkM1SUZzTjlhS3FnSG9TNDZVWTdlRDFmUFI4Yzh1Qk5jT3N5cVFQLWpQRjFYd09yaU1CNTDSAbABQVVfeXFMT0h5M2FwNnpKeXpfVWM0SDNYRnkxS0tpb1hyZ1l6Tlo5b1ZzSmM0V0pWY1lvMWt1T0ZMNzZDV1lqRVpIYXlRRU55NlMtZ2dtQ3V1cTZYWlMzM1pKZ3FpX0VKcnlBTUZkVTdqUkNOM0pObUZYZy1KYS1oWUY1V0t2UFpJcEpicWlTZmlWbFU3OFZQS1h3SUMwbkhxYmViUFVkUVdIQ3pnTVlFZllSazZxRlA?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T06:40:12.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-44",
+      "publisher": "baca pesan",
+      "title": "Kaleidoskop 2026: Karhutla Hanguskan 3,69 Juta Hektare Area, 15 Petugas Gugur, Tetangga Protes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkp6MnM3aXBJT3ZOSkVkLUVJM1dDME55OEh5Q21vRkVpSHA3TE1wOTNHdXZWTGZaU2JqdHNvbjlvMnl4cXd4dkNwYWJKb0puS25UbDRzTTZ0YzRDWVl3cXlvbFllR0VMU3NYVTdsMVEtekM5QnlQbUFET2pBMnA1ZEtBMlVWbFNTWVJ1RFZORFJnNEtlTkxRNU5hUjdEOGZURFBFa3BWUWNuQkVKc1djbmlEaFdfSWRSTlVjX3ZleWQ2NDJsVHdMRG5qNkw?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T06:34:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-45",
+      "publisher": "SuaraLira.com",
+      "title": "Guna Hindari Karhutla Babinsa Sertu Riza Effendi Pimpin Sisir Lahan Gambut.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnhvQkl1ZXZNNmFZd1lISWNLSWhDeG5Dd1ZLVDFsQ2hsTkxtNEhPRVdnUFNXLUpaVkd6MWk4ZjdUeWItQWFsYU15MVF6M1VWbnRvVEZlSHlOZzJRNU1TR29nbGtJUzZ3YmNlNkJaXzFQX1NyN1B6RG11bG1ENmFHc0hkUzZtRVlZejB2MjZmSWl5eGdsdXpKUzMwV3BTMllQcGJzcEZTMkNVLWRIMnFsRHd2anM?oc=5",
+      "sourceType": "secondary media report",
+      "publishedAt": "2026-12-25T06:19:42.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-46",
+      "publisher": "ASMC",
+      "title": "Regional haze situation report",
+      "url": "https://wis2.asmc.asean.org/regional-haze-situation/",
+      "sourceType": "dated contextual source report",
+      "publishedAt": "2026-10-22T09:48:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-47",
+      "publisher": "Singapore National Environment Agency",
+      "title": "Haze situation update",
+      "url": "https://www.nea.gov.sg/media/news/advisories/index/haze-situation-update-22-october-2026",
+      "sourceType": "dated contextual source report",
+      "publishedAt": "2026-10-22T10:00:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-48",
+      "publisher": "BMKG",
+      "title": "Jakarta smoke observation report",
+      "url": "https://www.bmkg.go.id/siaran-pers/bmkg-asap-sempat-terpantau-sesaat-di-jabodetabek-kini-sudah-menjauh",
+      "sourceType": "dated contextual source report",
+      "publishedAt": "2026-10-21T08:35:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    },
+    {
+      "id": "ref-49",
+      "publisher": "Ministry of Health of Indonesia",
+      "title": "Health-impact report",
+      "url": "https://www.kemkes.go.id/id/kemenkes-kirim-tambahan-masker-rumah-oksigen-diperluas-hadapi-karhutla",
+      "sourceType": "dated contextual source report",
+      "publishedAt": "2026-10-22T12:06:00.000Z",
+      "accessedAt": "2026-12-25T23:29:26.985Z"
+    }
+  ],
+  "notes": {
+    "newsTruncated": true,
+    "newsRejectedRecords": 0,
+    "apiErrors": {},
+    "method": "This is a 24-hour capture window ending at capturedAt. Records without a valid timestamp or verifiable HTTP(S) source are excluded. At most 40 recent in-period news headlines are retained and truncation is flagged. Missing or failed feeds are unavailable, not zero."
+  }
+}
